@@ -1,0 +1,946 @@
+{
+ "AeroBIM": {
+  "files": 2634,
+  "loc": {
+   "Python": 198108,
+   "Markdown": 25725,
+   "TypeScript": 21472,
+   "CSS": 6791,
+   "YAML": 2182,
+   "JavaScript": 2022,
+   "Shell": 392,
+   "TOML": 254,
+   "HTML": 54,
+   "Docker": 39,
+   "SQL": 15
+  },
+  "tests": 538,
+  "commits": 154,
+  "authors": {
+   "KonkovDV": 77,
+   "Konkov Dmitrij": 44,
+   "Claude": 18,
+   "dependabot[bot]": 13,
+   "Adinã Genaro": 2
+  },
+  "first": "2026-10-01",
+  "last": "2026-12-05",
+  "coauthors": {
+   "Konkov Dmitrij": 2
+  },
+  "ai_markers": 5,
+  "ci": 10,
+  "docker": 4,
+  "license": true,
+  "readme_bytes": 512,
+  "tags": 0,
+  "branches": 25,
+  "manifests": [
+   "backend/pyproject.toml",
+   "frontend/package.json"
+  ]
+ },
+ "DeftSort": {
+  "files": 1501,
+  "loc": {
+   "Python": 51366,
+   "Rust": 9255,
+   "Markdown": 4225,
+   "Shell": 2285,
+   "YAML": 645,
+   "TOML": 189
+  },
+  "tests": 57,
+  "commits": 125,
+  "authors": {
+   "team048-local": 118,
+   "Cursor Agent": 7
+  },
+  "first": "2026-11-09",
+  "last": "2026-11-12",
+  "coauthors": {
+   "Konkov Dmitrij": 7
+  },
+  "ai_markers": 0,
+  "ci": 1,
+  "docker": 0,
+  "license": true,
+  "readme_bytes": 37611,
+  "tags": 0,
+  "branches": 4,
+  "manifests": [
+   "requirements.txt",
+   "research/kaggle-sim/out_v3/solution/requirements.txt",
+   "research/kaggle-sim/out_v3/solution/src/team048_solution/package.xml",
+   "research/kaggle-sim/out_v3/solution/src/team048_solution/setup.py",
+   "research/kaggle-sim/out_v4/solution/requirements.txt",
+   "research/kaggle-sim/out_v4/solution/src/team048_solution/package.xml",
+   "research/kaggle-sim/out_v4/solution/src/team048_solution/setup.py",
+   "research/kaggle-sim/out_v4b/solution/requirements.txt",
+   "research/kaggle-sim/out_v4b/solution/src/team048_solution/package.xml",
+   "research/kaggle-sim/out_v4b/solution/src/team048_solution/setup.py",
+   "research/kaggle-sim/out_v5/solution/requirements.txt",
+   "research/kaggle-sim/out_v5/solution/src/team048_solution/package.xml"
+  ]
+ },
+ "Etalon": {
+  "files": 283,
+  "loc": {
+   "Python": 12124,
+   "Markdown": 4106,
+   "Shell": 1209,
+   "YAML": 832,
+   "HTML": 486,
+   "Docker": 387,
+   "CSS": 339,
+   "JavaScript": 193,
+   "TOML": 38
+  },
+  "tests": 20,
+  "commits": 16,
+  "authors": {
+   "Konkov Dmitrij": 16
+  },
+  "first": "2026-11-28",
+  "last": "2026-11-29",
+  "coauthors": {},
+  "ai_markers": 0,
+  "ci": 4,
+  "docker": 3,
+  "license": true,
+  "readme_bytes": 25035,
+  "tags": 0,
+  "branches": 1,
+  "manifests": [
+   "pyproject.toml",
+   "requirements.txt",
+   "scripts/package.json"
+  ]
+ },
+ "InvaRadar": {
+  "files": 522,
+  "loc": {
+   "Python": 11628,
+   "Markdown": 5830,
+   "Rust": 2304,
+   "JavaScript": 1993,
+   "YAML": 459,
+   "HTML": 205,
+   "TOML": 121,
+   "Docker": 19,
+   "Shell": 9
+  },
+  "tests": 24,
+  "commits": 48,
+  "authors": {
+   "KonkovDV": 25,
+   "Cursor Agent": 18,
+   "dependabot[bot]": 5
+  },
+  "first": "2026-10-30",
+  "last": "2026-12-01",
+  "coauthors": {
+   "Konkov Dmitrij": 18,
+   "dependabot[bot]": 3
+  },
+  "ai_markers": 0,
+  "ci": 3,
+  "docker": 1,
+  "license": true,
+  "readme_bytes": 46558,
+  "tags": 0,
+  "branches": 3,
+  "manifests": [
+   "core-rs/Cargo.toml",
+   "presentation/package.json",
+   "pro/pyproject.toml",
+   "pyproject.toml"
+  ]
+ },
+ "Kontur": {
+  "files": 688,
+  "loc": {
+   "Python": 59532,
+   "Markdown": 7154,
+   "YAML": 3877,
+   "TypeScript": 2056,
+   "JavaScript": 1083,
+   "SQL": 931,
+   "CSS": 302,
+   "Shell": 110,
+   "Docker": 96,
+   "TOML": 70,
+   "HTML": 12
+  },
+  "tests": 158,
+  "commits": 110,
+  "authors": {
+   "Konkov Dmitrij": 70,
+   "KonkovDV": 29,
+   "dependabot[bot]": 11
+  },
+  "first": "2026-09-29",
+  "last": "2026-11-27",
+  "coauthors": {
+   "KonkovDV": 24,
+   "dependabot[bot]": 5,
+   "Grok Bot": 1,
+   "Mario Bocelli": 1
+  },
+  "ai_markers": 0,
+  "ci": 9,
+  "docker": 6,
+  "license": false,
+  "readme_bytes": 37094,
+  "tags": 0,
+  "branches": 8,
+  "manifests": [
+   "backend/pyproject.toml",
+   "gateway/package.json",
+   "web/package.json"
+  ]
+ },
+ "Lime": {
+  "files": 14,
+  "loc": {
+   "Markdown": 2449,
+   "YAML": 68
+  },
+  "tests": 0,
+  "commits": 3,
+  "authors": {
+   "Kilo Code": 2,
+   "KonkovDV": 1
+  },
+  "first": "2026-04-14",
+  "last": "2026-04-14",
+  "coauthors": {},
+  "ai_markers": 0,
+  "ci": 0,
+  "docker": 0,
+  "license": true,
+  "readme_bytes": 3050,
+  "tags": 0,
+  "branches": 1,
+  "manifests": []
+ },
+ "Mandat": {
+  "files": 848,
+  "loc": {
+   "Python": 72781,
+   "Markdown": 10053,
+   "JavaScript": 6907,
+   "HTML": 2153,
+   "CSS": 1889,
+   "Shell": 1323,
+   "YAML": 980,
+   "TOML": 126,
+   "Docker": 44
+  },
+  "tests": 143,
+  "commits": 465,
+  "authors": {
+   "Konkov Dmitrij": 465
+  },
+  "first": "2026-11-17",
+  "last": "2026-11-29",
+  "coauthors": {},
+  "ai_markers": 0,
+  "ci": 7,
+  "docker": 3,
+  "license": true,
+  "readme_bytes": 56543,
+  "tags": 2,
+  "branches": 1,
+  "manifests": [
+   "pyproject.toml",
+   "scripts/package.json",
+   "submission/deck/package.json"
+  ]
+ },
+ "OMEGA-MATH": {
+  "files": 304,
+  "loc": {
+   "Python": 16341,
+   "Markdown": 12892,
+   "YAML": 5679,
+   "TeX": 200,
+   "TOML": 87,
+   "Lean": 58
+  },
+  "tests": 29,
+  "commits": 57,
+  "authors": {
+   "KonkovDV": 50,
+   "KonkovaElena": 4,
+   "dependabot[bot]": 3
+  },
+  "first": "2026-04-04",
+  "last": "2026-11-30",
+  "coauthors": {
+   "dependabot[bot]": 3
+  },
+  "ai_markers": 0,
+  "ci": 7,
+  "docker": 0,
+  "license": true,
+  "readme_bytes": 11714,
+  "tags": 0,
+  "branches": 2,
+  "manifests": [
+   "pyproject.toml",
+   "requirements.txt"
+  ]
+ },
+ "OpenRebar": {
+  "files": 398,
+  "loc": {
+   "C#": 30607,
+   "Markdown": 8478,
+   "Python": 3006,
+   "YAML": 728,
+   "XAML": 124,
+   "Shell": 47
+  },
+  "tests": 78,
+  "commits": 172,
+  "authors": {
+   "Konkov Dmitrij": 156,
+   "dependabot[bot]": 16
+  },
+  "first": "2026-10-01",
+  "last": "2026-12-02",
+  "coauthors": {},
+  "ai_markers": 0,
+  "ci": 6,
+  "docker": 0,
+  "license": true,
+  "readme_bytes": 12293,
+  "tags": 0,
+  "branches": 16,
+  "manifests": [
+   "OpenRebar.sln",
+   "ml/requirements.txt",
+   "src/OpenRebar.Application/OpenRebar.Application.csproj",
+   "src/OpenRebar.Cli/OpenRebar.Cli.csproj",
+   "src/OpenRebar.Domain/OpenRebar.Domain.csproj",
+   "src/OpenRebar.Infrastructure/OpenRebar.Infrastructure.csproj",
+   "src/OpenRebar.RevitPlugin/OpenRebar.RevitPlugin.csproj",
+   "tests/OpenRebar.Application.Tests/OpenRebar.Application.Tests.csproj",
+   "tests/OpenRebar.Cli.Tests/OpenRebar.Cli.Tests.csproj",
+   "tests/OpenRebar.Domain.Tests/OpenRebar.Domain.Tests.csproj",
+   "tests/OpenRebar.Infrastructure.Tests/OpenRebar.Infrastructure.Tests.csproj",
+   "tests/OpenRebar.TestCorpus/OpenRebar.TestCorpus.csproj"
+  ]
+ },
+ "RailBreak": {
+  "files": 289,
+  "loc": {
+   "Python": 22355,
+   "C++": 18229,
+   "Markdown": 5001,
+   "Shell": 784,
+   "YAML": 745,
+   "JavaScript": 134,
+   "Docker": 26,
+   "CMake": 16
+  },
+  "tests": 34,
+  "commits": 194,
+  "authors": {
+   "KonkovDV": 186,
+   "Konkov Dmitrij": 5,
+   "Claude": 3
+  },
+  "first": "2026-09-25",
+  "last": "2026-10-30",
+  "coauthors": {
+   "Claude Opus 5.5": 3
+  },
+  "ai_markers": 3,
+  "ci": 2,
+  "docker": 4,
+  "license": false,
+  "readme_bytes": 33842,
+  "tags": 1,
+  "branches": 1,
+  "manifests": [
+   "ci/tram_vehicle_msgs/CMakeLists.txt",
+   "ci/tram_vehicle_msgs/package.xml",
+   "railbreak_backup_odometry/CMakeLists.txt",
+   "railbreak_backup_odometry/package.xml",
+   "railbreak_backup_odometry/tools/CMakeLists.txt",
+   "standalone/CMakeLists.txt",
+   "tools/pitch/package.json",
+   "tram_dr_localization/CMakeLists.txt",
+   "tram_dr_localization/package.xml"
+  ]
+ },
+ "Svod": {
+  "files": 211,
+  "loc": {
+   "Python": 15537,
+   "HTML": 4414,
+   "Markdown": 1852,
+   "CSS": 416,
+   "JavaScript": 165,
+   "Shell": 157,
+   "YAML": 85,
+   "TOML": 60,
+   "Docker": 24
+  },
+  "tests": 22,
+  "commits": 8,
+  "authors": {
+   "Konkov Dmitrij": 8
+  },
+  "first": "2026-11-28",
+  "last": "2026-11-28",
+  "coauthors": {},
+  "ai_markers": 0,
+  "ci": 1,
+  "docker": 2,
+  "license": false,
+  "readme_bytes": 48203,
+  "tags": 0,
+  "branches": 1,
+  "manifests": [
+   "pyproject.toml"
+  ]
+ },
+ "SynAPS": {
+  "files": 709,
+  "loc": {
+   "Python": 89626,
+   "Markdown": 13525,
+   "TypeScript": 5919,
+   "Rust": 2794,
+   "YAML": 1173,
+   "TOML": 193,
+   "SQL": 174
+  },
+  "tests": 165,
+  "commits": 387,
+  "authors": {
+   "KonkovDV": 313,
+   "Konkov Dmitrij": 33,
+   "dependabot[bot]": 25,
+   "Claude": 8,
+   "Syn-APS Contributors": 8
+  },
+  "first": "2026-04-01",
+  "last": "2026-12-05",
+  "coauthors": {
+   "Claude Opus 5.5": 8,
+   "KonkovDV": 5,
+   "dependabot[bot]": 1
+  },
+  "ai_markers": 12,
+  "ci": 7,
+  "docker": 0,
+  "license": true,
+  "readme_bytes": 7151,
+  "tags": 0,
+  "branches": 11,
+  "manifests": [
+   "control-plane/package.json",
+   "native/synaps_native/Cargo.toml",
+   "pyproject.toml"
+  ]
+ },
+ "SynAPS-GridPlan": {
+  "files": 223,
+  "loc": {
+   "Python": 15480,
+   "Markdown": 7803,
+   "Rust": 4334,
+   "HTML": 1029,
+   "YAML": 246,
+   "TOML": 163
+  },
+  "tests": 49,
+  "commits": 239,
+  "authors": {
+   "Konkov Dmitrij": 136,
+   "KonkovDV": 93,
+   "dependabot[bot]": 10
+  },
+  "first": "2026-09-04",
+  "last": "2026-12-01",
+  "coauthors": {
+   "KonkovDV": 26,
+   "dependabot[bot]": 1
+  },
+  "ai_markers": 0,
+  "ci": 2,
+  "docker": 0,
+  "license": true,
+  "readme_bytes": 52539,
+  "tags": 5,
+  "branches": 4,
+  "manifests": [
+   "native/synaps-gridplan-rs/Cargo.toml",
+   "pyproject.toml"
+  ]
+ },
+ "SynAPS-MobiRoute": {
+  "files": 445,
+  "loc": {
+   "Python": 37815,
+   "Markdown": 4867,
+   "Rust": 3206,
+   "JavaScript": 1807,
+   "HTML": 536,
+   "CSS": 482,
+   "YAML": 459,
+   "TOML": 169,
+   "Java": 110
+  },
+  "tests": 73,
+  "commits": 245,
+  "authors": {
+   "Konkov Dmitrij": 242,
+   "dependabot[bot]": 3
+  },
+  "first": "2026-08-12",
+  "last": "2026-11-25",
+  "coauthors": {
+   "Konkov Dmitrij": 8,
+   "dependabot[bot]": 2
+  },
+  "ai_markers": 0,
+  "ci": 5,
+  "docker": 0,
+  "license": true,
+  "readme_bytes": 42793,
+  "tags": 2,
+  "branches": 2,
+  "manifests": [
+   "native/mobiroute_native/Cargo.toml",
+   "native/mobiroute_native/pyproject.toml",
+   "pyproject.toml"
+  ]
+ },
+ "SynAPS-ProgramPlan": {
+  "files": 147,
+  "loc": {
+   "Python": 17214,
+   "Markdown": 2734,
+   "HTML": 328,
+   "TOML": 84,
+   "YAML": 27
+  },
+  "tests": 43,
+  "commits": 41,
+  "authors": {
+   "KonkovDV": 39,
+   "Claude": 2
+  },
+  "first": "2026-10-05",
+  "last": "2026-10-08",
+  "coauthors": {
+   "Claude": 2
+  },
+  "ai_markers": 3,
+  "ci": 1,
+  "docker": 0,
+  "license": true,
+  "readme_bytes": 29747,
+  "tags": 0,
+  "branches": 2,
+  "manifests": [
+   "pyproject.toml"
+  ]
+ },
+ "SynAPS-RepairFlow": {
+  "files": 216,
+  "loc": {
+   "Python": 25843,
+   "Markdown": 3289,
+   "YAML": 343,
+   "TOML": 126,
+   "Rust": 42,
+   "Docker": 29
+  },
+  "tests": 75,
+  "commits": 197,
+  "authors": {
+   "Konkov Dmitrij": 192,
+   "KonkovDV": 5
+  },
+  "first": "2026-09-19",
+  "last": "2026-11-06",
+  "coauthors": {
+   "KonkovDV": 131
+  },
+  "ai_markers": 0,
+  "ci": 3,
+  "docker": 1,
+  "license": true,
+  "readme_bytes": 61232,
+  "tags": 0,
+  "branches": 1,
+  "manifests": [
+   "pyproject.toml"
+  ]
+ },
+ "SynAPS-SignPlan": {
+  "files": 246,
+  "loc": {
+   "Python": 8197,
+   "Markdown": 2631,
+   "HTML": 2548,
+   "Rust": 1085,
+   "TOML": 130,
+   "YAML": 67
+  },
+  "tests": 22,
+  "commits": 17,
+  "authors": {
+   "KonkovDV": 17
+  },
+  "first": "2026-08-31",
+  "last": "2026-09-01",
+  "coauthors": {},
+  "ai_markers": 0,
+  "ci": 1,
+  "docker": 0,
+  "license": true,
+  "readme_bytes": 14043,
+  "tags": 2,
+  "branches": 1,
+  "manifests": [
+   "native/Cargo.toml",
+   "native/pyproject.toml",
+   "pyproject.toml"
+  ]
+ },
+ "Synergy": {
+  "files": 862,
+  "loc": {
+   "JavaScript": 35408,
+   "Markdown": 6878,
+   "HTML": 5675,
+   "Python": 3791,
+   "CSS": 3231,
+   "Swift": 975,
+   "Java": 467,
+   "YAML": 311,
+   "Kotlin": 216,
+   "Shell": 189,
+   "C": 180,
+   "C#": 81,
+   "TypeScript": 57
+  },
+  "tests": 80,
+  "commits": 439,
+  "authors": {
+   "SYNERGY": 266,
+   "KonkovDV": 123,
+   "Claude": 26,
+   "Konkov Dmitrij": 23,
+   "dependabot[bot]": 1
+  },
+  "first": "2026-10-17",
+  "last": "2026-11-24",
+  "coauthors": {
+   "Claude Opus 5.5": 29
+  },
+  "ai_markers": 29,
+  "ci": 4,
+  "docker": 0,
+  "license": true,
+  "readme_bytes": 28602,
+  "tags": 0,
+  "branches": 38,
+  "manifests": [
+   "lab/requirements.txt",
+   "package.json"
+  ]
+ },
+ "Vesta": {
+  "files": 1133,
+  "loc": {
+   "TypeScript": 204870,
+   "Markdown": 1866,
+   "SQL": 1369,
+   "YAML": 297,
+   "Docker": 41
+  },
+  "tests": 49,
+  "commits": 86,
+  "authors": {
+   "KonkovDV": 32,
+   "Claude": 31,
+   "dependabot[bot]": 18,
+   "Konkov Dmitrij": 5
+  },
+  "first": "2026-10-23",
+  "last": "2026-12-04",
+  "coauthors": {
+   "Claude Opus 5.5": 31
+  },
+  "ai_markers": 35,
+  "ci": 3,
+  "docker": 2,
+  "license": true,
+  "readme_bytes": 10279,
+  "tags": 0,
+  "branches": 16,
+  "manifests": [
+   "package.json"
+  ]
+ },
+ "brinevalue-os": {
+  "files": 73,
+  "loc": {
+   "Python": 2628,
+   "Markdown": 884,
+   "YAML": 32,
+   "TOML": 26,
+   "HTML": 24,
+   "Docker": 15
+  },
+  "tests": 15,
+  "commits": 9,
+  "authors": {
+   "KonkovDV": 9
+  },
+  "first": "2026-07-23",
+  "last": "2026-07-24",
+  "coauthors": {},
+  "ai_markers": 0,
+  "ci": 0,
+  "docker": 2,
+  "license": true,
+  "readme_bytes": 9975,
+  "tags": 2,
+  "branches": 1,
+  "manifests": [
+   "pyproject.toml",
+   "requirements.txt"
+  ]
+ },
+ "drillguard-os": {
+  "files": 74,
+  "loc": {
+   "Python": 3581,
+   "Markdown": 809,
+   "HTML": 439,
+   "TOML": 59,
+   "YAML": 25
+  },
+  "tests": 19,
+  "commits": 12,
+  "authors": {
+   "KonkovDV": 12
+  },
+  "first": "2026-07-23",
+  "last": "2026-07-24",
+  "coauthors": {},
+  "ai_markers": 0,
+  "ci": 1,
+  "docker": 0,
+  "license": true,
+  "readme_bytes": 16656,
+  "tags": 0,
+  "branches": 1,
+  "manifests": [
+   "pyproject.toml"
+  ]
+ },
+ "expds-koz3": {
+  "files": 199,
+  "loc": {
+   "Python": 37761,
+   "Rust": 3120,
+   "Markdown": 1412,
+   "TOML": 369,
+   "YAML": 40,
+   "Docker": 25
+  },
+  "tests": 69,
+  "commits": 1,
+  "authors": {
+   "Konkov Dmitrij": 1
+  },
+  "first": "2026-11-20",
+  "last": "2026-11-20",
+  "coauthors": {},
+  "ai_markers": 0,
+  "ci": 1,
+  "docker": 1,
+  "license": true,
+  "readme_bytes": 16918,
+  "tags": 0,
+  "branches": 1,
+  "manifests": [
+   "pyproject.toml",
+   "requirements.txt",
+   "rust/expds_core/Cargo.toml",
+   "rust/expds_core/pyproject.toml"
+  ]
+ },
+ "fsp-talent": {
+  "files": 897,
+  "loc": {
+   "Python": 60673,
+   "TypeScript": 16704,
+   "Markdown": 6367,
+   "YAML": 842,
+   "JavaScript": 462,
+   "Shell": 316,
+   "CSS": 286,
+   "TOML": 91,
+   "Docker": 69,
+   "HTML": 57
+  },
+  "tests": 352,
+  "commits": 938,
+  "authors": {
+   "Konkov Dmitrij": 802,
+   "Chris Loveness (Grok Bot)": 71,
+   "KonkovDV": 33,
+   "Claude": 26,
+   "fsp-talent": 4
+  },
+  "first": "2026-10-03",
+  "last": "2026-10-23",
+  "coauthors": {
+   "Claude Opus 5.5": 26,
+   "Grok Bot": 24,
+   "fsp-fix": 14,
+   "Dmitry Konkov": 10,
+   "KonkovDV": 9
+  },
+  "ai_markers": 26,
+  "ci": 1,
+  "docker": 7,
+  "license": true,
+  "readme_bytes": 113943,
+  "tags": 0,
+  "branches": 1,
+  "manifests": [
+   "backend/pyproject.toml",
+   "docs/tools/package.json",
+   "frontend/package.json"
+  ]
+ },
+ "hod-mysli-2026-alphabet": {
+  "files": 162,
+  "loc": {
+   "Python": 11928,
+   "Rust": 7908,
+   "Lean": 1869,
+   "Markdown": 1149,
+   "Notebook": 778,
+   "CUDA": 763,
+   "C": 561,
+   "YAML": 203,
+   "TOML": 23
+  },
+  "tests": 4,
+  "commits": 125,
+  "authors": {
+   "KonkovDV": 125
+  },
+  "first": "2026-09-28",
+  "last": "2026-11-06",
+  "coauthors": {},
+  "ai_markers": 0,
+  "ci": 2,
+  "docker": 0,
+  "license": true,
+  "readme_bytes": 18948,
+  "tags": 0,
+  "branches": 1,
+  "manifests": [
+   "requirements.txt",
+   "rsrc/Cargo.toml"
+  ]
+ },
+ "open-integrity-twin": {
+  "files": 38,
+  "loc": {
+   "Python": 2227,
+   "Markdown": 777,
+   "TOML": 29,
+   "YAML": 27,
+   "Docker": 9
+  },
+  "tests": 2,
+  "commits": 13,
+  "authors": {
+   "KonkovDV": 13
+  },
+  "first": "2026-07-23",
+  "last": "2026-07-24",
+  "coauthors": {},
+  "ai_markers": 0,
+  "ci": 1,
+  "docker": 2,
+  "license": true,
+  "readme_bytes": 4319,
+  "tags": 1,
+  "branches": 1,
+  "manifests": [
+   "pyproject.toml"
+  ]
+ },
+ "rightrack": {
+  "files": 98,
+  "loc": {
+   "HTML": 2243,
+   "JavaScript": 2038,
+   "CSS": 682,
+   "YAML": 73,
+   "Markdown": 66
+  },
+  "tests": 10,
+  "commits": 7,
+  "authors": {
+   "Konkov Dmitrij": 7
+  },
+  "first": "2026-11-14",
+  "last": "2026-11-16",
+  "coauthors": {},
+  "ai_markers": 0,
+  "ci": 1,
+  "docker": 0,
+  "license": true,
+  "readme_bytes": 5748,
+  "tags": 0,
+  "branches": 3,
+  "manifests": [
+   "package.json"
+  ]
+ },
+ "wellguard-os": {
+  "files": 58,
+  "loc": {
+   "Python": 2294,
+   "Markdown": 615,
+   "TOML": 26,
+   "YAML": 22,
+   "Docker": 7
+  },
+  "tests": 11,
+  "commits": 6,
+  "authors": {
+   "KonkovDV": 6
+  },
+  "first": "2026-07-24",
+  "last": "2026-07-28",
+  "coauthors": {},
+  "ai_markers": 0,
+  "ci": 1,
+  "docker": 2,
+  "license": true,
+  "readme_bytes": 8866,
+  "tags": 0,
+  "branches": 1,
+  "manifests": [
+   "pyproject.toml"
+  ]
+ }
+}

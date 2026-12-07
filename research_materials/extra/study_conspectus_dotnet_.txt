@@ -1,0 +1,58 @@
+Т-Образование
+[link: /school/]
+[link: /school/mshp/]
+[link: /it-courses/]
+[link: /school/generation/]
+[link: /activities/sirius/]
+[link: /school/bilet-v-leto/]
+[link: /school/project-activities/]
+[link: /study/conspectus/]
+[link: /activities/]
+[link: /academy/]
+[link: /it-courses/]
+[link: /academy/base/]
+[link: /academy/start-in-career/]
+[link: /academy/]
+[link: /activities/sirius/]
+[link: /scholarship/]
+[link: /study/conspectus/]
+[link: /activities/events/]
+[link: /start/]
+[link: /experience-in-it/]
+[link: https://tbank-online.com/career/]
+[link: /work/professors/]
+[link: /start/mshp/]
+[link: /teachers/]
+[link: /activities/grant-elementary/]
+[link: /school/partnership-schools/]
+[link: /school/project-activities/]
+[link: /start/mshp/]
+[link: /study/conspectus/]
+[link: /activities/events/]
+[link: /legal/]
+[link: /]
+Личный кабинет
+[link: https://edu.tbank.ru/sign-in/]
+[link: /study/conspectus/]
+[link: /study/conspectus/dotnet/]
+Выбор профессии: .NET-разработчик
+Я Иван Артемов, куратор курса Т-Банка «Разработчик .NET». Расскажу о задачах и требованиях к учащимся, а еще об особенностях нашей работы.
+Мой суммарный опыт в .NET — больше десяти лет. Я успел поработать в разных компаниях, в том числе в Microsoft Russia. С 2016 года работаю в Т-Банке.
+О профессии
+С появлением .NET Core в 2016 году разработка на платформе .NET получила второе дыхание: критика, что .NET работает только на Windows, больше не имела силы. Сейчас .NET — оптимальный выбор для разработки широкого спектра приложений, например Web, Desktop, Mobile, Games, с использованием наиболее удобного и динамично развивающегося языка C#.
+Сейчас я работаю архитектором отдела. В мои обязанности входит проектирование систем, которые легко разрабатывать и поддерживать, при этом не забывая учитывать бизнес-потребности заказчиков. Если система простая и понятная, не доставляет проблем разработчикам, DevOps или заказчикам, я считаю, что выполнил свою работу хорошо.
+В Т-Банке работают около 200 .NET-разработчиков, которые создают десятки проектов для различных направлений. Это, например, облачная платформа TWork для тысяч удаленных рабочих мест, облачная телефония, система голосовой биометрии, система оценки качества обслуживания, различные автоматизации в сфере HR и развития сотрудников.
+Как подготовиться к специальности
+На курс «Разработчик .NET» мы ждем студентов и выпускников с C# в бэкграунде и опытом решения алгоритмических задач. От вас нужно базовое знание Git (chekout, commit, push, pull) и минимальный опыт работы с платформой .NET: массивы, строки, коллекции. Такой код не должен пугать: var result = list.Where (p=>p.Value>100).Sum ();. Большим плюсом будут свои pet-проекты любой сложности.
+Курс помогает систематизировать и углубить свои знания платформы .NET, перенять знания опытных разработчиков и попрактиковаться в создании современных и гибких web-приложений на фреймворке ASP.NET Core.
+Цель курса — сделать так, чтобы начинающий специалист мог легко встроиться в команду и решать практические задачи, постепенно повышая уровень ответственности и экспертизы. Рядом с опытными коллегами начинающие разработчики быстро растут и становятся самостоятельными, способными решать задачи бизнеса более эффективно.
+Мы смотрим не только на код: очень важна и мотивация. Нам нужны любознательные и голодные до знаний люди, которые планируют связать свою карьеру с разработкой.
+Если вам интересна .NET-разработка, присмотритесь к нашим курсам и стажировке по .NET.
+По всем вопросам обращайтесь на best-talents@tbank.ru
+[link: https://vk.com/teducation/]
+[link: https://t.me/tbank_education/]
+[link: https://cdn.tbank-online.com/static/documents/4b32516b-5760-4af2-a331-7385c9394edd.pdf]
+[link: /study/documents/]
+2026, АНО ДПО «Т‑Образование»
+[link: https://cdn.tbank-online.com/static/documents/personal-data-processing-policy-of-t-education.pdf]
+[link: https://cdn.tbank-online.com/static/documents/e4f5df1b-5401-4091-b6ca-8af82e27ed4b.pdf]

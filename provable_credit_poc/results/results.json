@@ -1,0 +1,4426 @@
+{
+ "data": {
+  "dpd_special_codes_rows": 269,
+  "util_gt_10_rows": 241,
+  "debt_ratio_without_income_rows": 31970,
+  "rows": 150000,
+  "default_rate": 0.06684,
+  "train": 90000,
+  "valid": 30000,
+  "test": 30000,
+  "sha256": "bd4eeb5341b179a4caaa48a6e673f8198014455608f5afe21a3f6f1a900498f9"
+ },
+ "quality": {
+  "scorecard": {
+   "gini": 0.7081258810466242,
+   "auc": 0.8540629405233121,
+   "ks": 0.5568988762243348,
+   "brier": 0.0508744510972492,
+   "logloss": 0.18441902713925593,
+   "ece": 0.003778516767761856
+  },
+  "lgb_mono": {
+   "gini": 0.7403976395856224,
+   "auc": 0.8701988197928112,
+   "ks": 0.5913922997471494,
+   "brier": 0.0485511957761103,
+   "logloss": 0.1757312028632814,
+   "ece": 0.0025117233157100263
+  },
+  "lgb_free": {
+   "gini": 0.7418995643593285,
+   "auc": 0.8709497821796642,
+   "ks": 0.5940413299667424,
+   "brier": 0.04839034901183166,
+   "logloss": 0.17488754595883907,
+   "ece": 0.002365382769023057
+  }
+ },
+ "bootstrap": {
+  "scorecard": {
+   "gini_ci": [
+    0.6904266642154306,
+    0.7250986476333825
+   ],
+   "delta_vs_ref": 0.0,
+   "delta_ci": [
+    0.0,
+    0.0
+   ],
+   "p_delta_le_0": 1.0
+  },
+  "lgb_mono": {
+   "gini_ci": [
+    0.7232421302008152,
+    0.7564207005443622
+   ],
+   "delta_vs_ref": 0.03214318092478598,
+   "delta_ci": [
+    0.025542047396130203,
+    0.03895389542834464
+   ],
+   "p_delta_le_0": 0.0
+  },
+  "lgb_free": {
+   "gini_ci": [
+    0.7252634550323053,
+    0.7581046168870134
+   ],
+   "delta_vs_ref": 0.03366016088160603,
+   "delta_ci": [
+    0.026592012688176955,
+    0.04075095223630396
+   ],
+   "p_delta_le_0": 0.0
+  }
+ },
+ "price_of_monotonicity": {
+  "gini_ci": [
+   0.7232421302008152,
+   0.7564207005443622
+  ],
+  "delta_vs_ref": -0.0015169799568200458,
+  "delta_ci": [
+   -0.003822194452839095,
+   0.0007160121745892084
+  ],
+  "p_delta_le_0": 0.908
+ },
+ "complexity": {
+  "scorecard_bins": 52,
+  "lgb_mono_trees": 167,
+  "lgb_free_trees": 164,
+  "leaves_per_tree": 15
+ },
+ "seed_stability": {
+  "mono": {
+   "gini": [
+    0.7403976395856224,
+    0.7391990108671882,
+    0.7402951987774804,
+    0.7400609032874146,
+    0.7391888914969229
+   ],
+   "mean": 0.7398283288029257,
+   "std": 0.0005918391597004557
+  },
+  "free": {
+   "gini": [
+    0.7418995643593285,
+    0.7427438904079326,
+    0.7423104499868385,
+    0.7425931509857255,
+    0.7420164181437814
+   ],
+   "mean": 0.7423126947767213,
+   "std": 0.0003616099354372708
+  }
+ },
+ "certificates": {
+  "lgb_mono": {
+   "util": {
+    "direction": 1,
+    "trees": 167,
+    "trees_violating": 0,
+    "violating_leaf_pairs": 0,
+    "max_leaf_gap": 0.0,
+    "certified_monotone": true
+   },
+   "age": {
+    "direction": -1,
+    "trees": 167,
+    "trees_violating": 0,
+    "violating_leaf_pairs": 0,
+    "max_leaf_gap": 0.0,
+    "certified_monotone": true
+   },
+   "dpd30": {
+    "direction": 1,
+    "trees": 167,
+    "trees_violating": 0,
+    "violating_leaf_pairs": 0,
+    "max_leaf_gap": 0.0,
+    "certified_monotone": true
+   },
+   "dpd60": {
+    "direction": 1,
+    "trees": 167,
+    "trees_violating": 0,
+    "violating_leaf_pairs": 0,
+    "max_leaf_gap": 0.0,
+    "certified_monotone": true
+   },
+   "dpd90": {
+    "direction": 1,
+    "trees": 167,
+    "trees_violating": 0,
+    "violating_leaf_pairs": 0,
+    "max_leaf_gap": 0.0,
+    "certified_monotone": true
+   },
+   "debt_ratio": {
+    "direction": 1,
+    "trees": 167,
+    "trees_violating": 0,
+    "violating_leaf_pairs": 0,
+    "max_leaf_gap": 0.0,
+    "certified_monotone": true
+   },
+   "income": {
+    "direction": -1,
+    "trees": 167,
+    "trees_violating": 0,
+    "violating_leaf_pairs": 0,
+    "max_leaf_gap": 0.0,
+    "certified_monotone": true
+   }
+  },
+  "lgb_free": {
+   "util": {
+    "direction": 1,
+    "trees": 164,
+    "trees_violating": 130,
+    "violating_leaf_pairs": 1371,
+    "max_leaf_gap": 0.13209282299136516,
+    "certified_monotone": false
+   },
+   "age": {
+    "direction": -1,
+    "trees": 164,
+    "trees_violating": 112,
+    "violating_leaf_pairs": 881,
+    "max_leaf_gap": 0.12425658899388296,
+    "certified_monotone": false
+   },
+   "dpd30": {
+    "direction": 1,
+    "trees": 164,
+    "trees_violating": 79,
+    "violating_leaf_pairs": 466,
+    "max_leaf_gap": 0.10352168060459288,
+    "certified_monotone": false
+   },
+   "dpd60": {
+    "direction": 1,
+    "trees": 164,
+    "trees_violating": 53,
+    "violating_leaf_pairs": 200,
+    "max_leaf_gap": 0.07642391229196227,
+    "certified_monotone": false
+   },
+   "dpd90": {
+    "direction": 1,
+    "trees": 164,
+    "trees_violating": 76,
+    "violating_leaf_pairs": 247,
+    "max_leaf_gap": 0.08511077314752033,
+    "certified_monotone": false
+   },
+   "debt_ratio": {
+    "direction": 1,
+    "trees": 164,
+    "trees_violating": 108,
+    "violating_leaf_pairs": 590,
+    "max_leaf_gap": 0.10259422320293436,
+    "certified_monotone": false
+   },
+   "income": {
+    "direction": -1,
+    "trees": 164,
+    "trees_violating": 108,
+    "violating_leaf_pairs": 757,
+    "max_leaf_gap": 0.12297849022238173,
+    "certified_monotone": false
+   }
+  },
+  "scorecard": {
+   "util": {
+    "direction": 1,
+    "grid_points": 2015,
+    "certified_monotone": true,
+    "max_reversal": 0.0
+   },
+   "age": {
+    "direction": -1,
+    "grid_points": 2014,
+    "certified_monotone": true,
+    "max_reversal": 0.0
+   },
+   "dpd30": {
+    "direction": 1,
+    "grid_points": 2003,
+    "certified_monotone": true,
+    "max_reversal": 0.0
+   },
+   "dpd60": {
+    "direction": 1,
+    "grid_points": 2001,
+    "certified_monotone": true,
+    "max_reversal": 0.0
+   },
+   "dpd90": {
+    "direction": 1,
+    "grid_points": 2002,
+    "certified_monotone": true,
+    "max_reversal": 0.0
+   },
+   "debt_ratio": {
+    "direction": 1,
+    "grid_points": 2011,
+    "certified_monotone": true,
+    "max_reversal": 0.0
+   },
+   "income": {
+    "direction": -1,
+    "grid_points": 2014,
+    "certified_monotone": true,
+    "max_reversal": 0.0
+   }
+  }
+ },
+ "counterexamples": {
+  "lgb_mono": {
+   "util": {
+    "direction": 1,
+    "grid_points": 39,
+    "applicants": 5000,
+    "share_with_violation": 0.0,
+    "share_reversal_gt_1pp": 0.0,
+    "share_reversal_gt_5pp": 0.0,
+    "max_pd_reversal": 0.0,
+    "worst": []
+   },
+   "age": {
+    "direction": -1,
+    "grid_points": 73,
+    "applicants": 5000,
+    "share_with_violation": 0.0,
+    "share_reversal_gt_1pp": 0.0,
+    "share_reversal_gt_5pp": 0.0,
+    "max_pd_reversal": 0.0,
+    "worst": []
+   },
+   "dpd30": {
+    "direction": 1,
+    "grid_points": 11,
+    "applicants": 5000,
+    "share_with_violation": 0.0,
+    "share_reversal_gt_1pp": 0.0,
+    "share_reversal_gt_5pp": 0.0,
+    "max_pd_reversal": 0.0,
+    "worst": []
+   },
+   "dpd60": {
+    "direction": 1,
+    "grid_points": 11,
+    "applicants": 5000,
+    "share_with_violation": 0.0,
+    "share_reversal_gt_1pp": 0.0,
+    "share_reversal_gt_5pp": 0.0,
+    "max_pd_reversal": 0.0,
+    "worst": []
+   },
+   "dpd90": {
+    "direction": 1,
+    "grid_points": 11,
+    "applicants": 5000,
+    "share_with_violation": 0.0,
+    "share_reversal_gt_1pp": 0.0,
+    "share_reversal_gt_5pp": 0.0,
+    "max_pd_reversal": 0.0,
+    "worst": []
+   },
+   "debt_ratio": {
+    "direction": 1,
+    "grid_points": 50,
+    "applicants": 5000,
+    "share_with_violation": 0.0,
+    "share_reversal_gt_1pp": 0.0,
+    "share_reversal_gt_5pp": 0.0,
+    "max_pd_reversal": 0.0,
+    "worst": []
+   },
+   "income": {
+    "direction": -1,
+    "grid_points": 49,
+    "applicants": 5000,
+    "share_with_violation": 0.0,
+    "share_reversal_gt_1pp": 0.0,
+    "share_reversal_gt_5pp": 0.0,
+    "max_pd_reversal": 0.0,
+    "worst": []
+   }
+  },
+  "lgb_free": {
+   "util": {
+    "direction": 1,
+    "grid_points": 58,
+    "applicants": 5000,
+    "share_with_violation": 1.0,
+    "share_reversal_gt_1pp": 0.472,
+    "share_reversal_gt_5pp": 0.0528,
+    "max_pd_reversal": 0.17464480324594095,
+    "worst": [
+     {
+      "row": 2272,
+      "from_value": 0.0,
+      "to_value": 0.317547222,
+      "pd_from": 0.5283503708759686,
+      "pd_to": 0.35370556763002764
+     },
+     {
+      "row": 4194,
+      "from_value": 0.0,
+      "to_value": 0.23532896,
+      "pd_from": 0.49230157495493293,
+      "pd_to": 0.32934289193236793
+     },
+     {
+      "row": 4785,
+      "from_value": 0.0,
+      "to_value": 0.23532896,
+      "pd_from": 0.4835925440325502,
+      "pd_to": 0.32096676573368393
+     }
+    ]
+   },
+   "age": {
+    "direction": -1,
+    "grid_points": 73,
+    "applicants": 5000,
+    "share_with_violation": 1.0,
+    "share_reversal_gt_1pp": 0.426,
+    "share_reversal_gt_5pp": 0.06,
+    "max_pd_reversal": 0.1806740613815618,
+    "worst": [
+     {
+      "row": 156,
+      "from_value": 68.0,
+      "to_value": 88.0,
+      "pd_from": 0.23701085542727715,
+      "pd_to": 0.41768491680883896
+     },
+     {
+      "row": 2198,
+      "from_value": 61.0,
+      "to_value": 88.0,
+      "pd_from": 0.3013789755074693,
+      "pd_to": 0.46595418051267284
+     },
+     {
+      "row": 4167,
+      "from_value": 70.0,
+      "to_value": 88.0,
+      "pd_from": 0.18549078444191436,
+      "pd_to": 0.3499412270326211
+     }
+    ]
+   },
+   "dpd30": {
+    "direction": 1,
+    "grid_points": 11,
+    "applicants": 5000,
+    "share_with_violation": 1.0,
+    "share_reversal_gt_1pp": 0.302,
+    "share_reversal_gt_5pp": 0.0002,
+    "max_pd_reversal": 0.06853989375900427,
+    "worst": [
+     {
+      "row": 797,
+      "from_value": 0.0,
+      "to_value": 1.0,
+      "pd_from": 0.41211424418423626,
+      "pd_to": 0.343574350425232
+     },
+     {
+      "row": 1383,
+      "from_value": 1.0,
+      "to_value": 7.0,
+      "pd_from": 0.49911319523187303,
+      "pd_to": 0.46614086855290404
+     },
+     {
+      "row": 855,
+      "from_value": 2.0,
+      "to_value": 7.0,
+      "pd_from": 0.586170239600063,
+      "pd_to": 0.564121168699387
+     }
+    ]
+   },
+   "dpd60": {
+    "direction": 1,
+    "grid_points": 11,
+    "applicants": 5000,
+    "share_with_violation": 0.9916,
+    "share_reversal_gt_1pp": 0.0,
+    "share_reversal_gt_5pp": 0.0,
+    "max_pd_reversal": 0.008290565435483954,
+    "worst": [
+     {
+      "row": 4928,
+      "from_value": 2.0,
+      "to_value": 4.0,
+      "pd_from": 0.5049884395866563,
+      "pd_to": 0.49669787415117234
+     },
+     {
+      "row": 3325,
+      "from_value": 2.0,
+      "to_value": 4.0,
+      "pd_from": 0.5052729623537517,
+      "pd_to": 0.4969824155159616
+     },
+     {
+      "row": 768,
+      "from_value": 3.0,
+      "to_value": 4.0,
+      "pd_from": 0.5023136670115798,
+      "pd_to": 0.4940231892548357
+     }
+    ]
+   },
+   "dpd90": {
+    "direction": 1,
+    "grid_points": 11,
+    "applicants": 5000,
+    "share_with_violation": 0.0022,
+    "share_reversal_gt_1pp": 0.0,
+    "share_reversal_gt_5pp": 0.0,
+    "max_pd_reversal": 0.004517307744264509,
+    "worst": [
+     {
+      "row": 594,
+      "from_value": 4.0,
+      "to_value": 6.0,
+      "pd_from": 0.6089227640785979,
+      "pd_to": 0.6044054563343334
+     },
+     {
+      "row": 990,
+      "from_value": 4.0,
+      "to_value": 6.0,
+      "pd_from": 0.48766235286232007,
+      "pd_to": 0.4840223419859039
+     },
+     {
+      "row": 1812,
+      "from_value": 4.0,
+      "to_value": 6.0,
+      "pd_from": 0.48321334265903254,
+      "pd_to": 0.4795754553377078
+     }
+    ]
+   },
+   "debt_ratio": {
+    "direction": 1,
+    "grid_points": 63,
+    "applicants": 5000,
+    "share_with_violation": 1.0,
+    "share_reversal_gt_1pp": 0.2536,
+    "share_reversal_gt_5pp": 0.0206,
+    "max_pd_reversal": 0.1601086931249534,
+    "worst": [
+     {
+      "row": 2939,
+      "from_value": 0.05019391850000001,
+      "to_value": 1.6000952505000001,
+      "pd_from": 0.4554873490525828,
+      "pd_to": 0.2953786559276294
+     },
+     {
+      "row": 1399,
+      "from_value": 0.06522554150000001,
+      "to_value": 1.6000952505000001,
+      "pd_from": 0.37586603393132983,
+      "pd_to": 0.23499497132897326
+     },
+     {
+      "row": 641,
+      "from_value": 0.07873211000000001,
+      "to_value": 0.6804004465000001,
+      "pd_from": 0.5597963257162457,
+      "pd_to": 0.4352216672661753
+     }
+    ]
+   },
+   "income": {
+    "direction": -1,
+    "grid_points": 61,
+    "applicants": 5000,
+    "share_with_violation": 1.0,
+    "share_reversal_gt_1pp": 0.3554,
+    "share_reversal_gt_5pp": 0.0614,
+    "max_pd_reversal": 0.21853068341677634,
+    "worst": [
+     {
+      "row": 705,
+      "from_value": 500.0,
+      "to_value": 5388.500000000001,
+      "pd_from": 0.3516123371123973,
+      "pd_to": 0.5701430205291736
+     },
+     {
+      "row": 3512,
+      "from_value": 500.0,
+      "to_value": 5388.500000000001,
+      "pd_from": 0.354611363665887,
+      "pd_to": 0.5252387723579813
+     },
+     {
+      "row": 3369,
+      "from_value": 500.0,
+      "to_value": 3200.5000000000005,
+      "pd_from": 0.5031292347352603,
+      "pd_to": 0.6657454349808717
+     }
+    ]
+   }
+  }
+ },
+ "recourse": {
+  "tau": 0.15,
+  "approval_rate_test": 0.8798,
+  "rejected_test": 3606,
+  "analysed": 400,
+  "all_exact": true,
+  "share_feasible": 0.69,
+  "share_certified_no_path": 0.31000000000000005,
+  "median_cost_opt": 3.6016035749999995,
+  "share_top_factor_immutable": 0.715,
+  "share_tip_given": 0.9875,
+  "share_tip_flips": 0.5375,
+  "share_tip_flips_among_feasible": 0.7789855072463768,
+  "tip_vs_opt_cost_ratio_median": 2.288731583250171,
+  "median_grid": 17808.0
+ },
+ "recourse_examples": [
+  {
+   "test_row": 17940,
+   "pd_now": 0.5859375,
+   "shap_tip": "снизить утилизацию лимитов с 105% до 11%",
+   "shap_tip_pd": 0.289044289044289,
+   "optimal_plan": "снизить утилизацию лимитов с 105% до 22%; снизить долговую нагрузку с 47% до 0% (частично погасить долги); подтвердить доход 6 511 вместо 5 300 в месяц (+23%); закрыть неиспользуемые кредитные линии: 11 -> 8",
+   "optimal_pd": 0.14578005115089512,
+   "optimal_cost": 19.037851303301892,
+   "dpd90": 0.0,
+   "age": 48.0
+  },
+  {
+   "test_row": 20103,
+   "pd_now": 0.5428571428571428,
+   "shap_tip": "снизить утилизацию лимитов с 103% до 11%",
+   "shap_tip_pd": 0.17153284671532848,
+   "optimal_plan": "снизить утилизацию лимитов с 103% до 48%; снизить долговую нагрузку с 41% до 29% (частично погасить долги); закрыть неиспользуемые кредитные линии: 15 -> 13",
+   "optimal_pd": 0.14578005115089512,
+   "optimal_cost": 7.605972545,
+   "dpd90": 0.0,
+   "age": 41.0
+  },
+  {
+   "test_row": 26142,
+   "pd_now": 0.5345911949685535,
+   "shap_tip": "снизить утилизацию лимитов с 126% до 11%",
+   "shap_tip_pd": 0.289044289044289,
+   "optimal_plan": "снизить утилизацию лимитов с 126% до 11%; снизить долговую нагрузку с 367% до 86% (частично погасить долги)",
+   "optimal_pd": 0.14578005115089512,
+   "optimal_cost": 39.58110338,
+   "dpd90": 0.0,
+   "age": 33.0
+  },
+  {
+   "test_row": 3870,
+   "pd_now": 0.5345911949685535,
+   "shap_tip": "снизить утилизацию лимитов с 92% до 11%",
+   "shap_tip_pd": 0.289044289044289,
+   "optimal_plan": "снизить утилизацию лимитов с 92% до 8%; снизить долговую нагрузку с 80% до 30% (частично погасить долги); подтвердить доход 5 201 вместо 5 200 в месяц (+0%); закрыть неиспользуемые кредитные линии: 17 -> 13",
+   "optimal_pd": 0.14578005115089512,
+   "optimal_cost": 15.337468361923081,
+   "dpd90": 0.0,
+   "age": 52.0
+  },
+  {
+   "test_row": 12325,
+   "pd_now": 0.49411764705882355,
+   "shap_tip": "снизить утилизацию лимитов с 100% до 11%",
+   "shap_tip_pd": 0.289044289044289,
+   "optimal_plan": "снизить утилизацию лимитов с 100% до 30%; снизить долговую нагрузку с 89% до 31% (частично погасить долги); закрыть неиспользуемые кредитные линии: 14 -> 13",
+   "optimal_pd": 0.14578005115089512,
+   "optimal_cost": 13.360879869999998,
+   "dpd90": 0.0,
+   "age": 47.0
+  }
+ ],
+ "portfolio": {
+  "params": {
+   "apr": 0.3,
+   "term": 24,
+   "menu_incomes": [
+    2.0,
+    4.0,
+    6.0,
+    9.0,
+    12.0
+   ],
+   "margin": 0.12,
+   "loss": 0.45,
+   "q4_2026": [
+    0.15,
+    0.01
+   ],
+   "q3_2026": [
+    0.18,
+    0.03
+   ]
+  },
+  "policies": {
+   "opt[scorecard]": {
+    "approval_rate": 0.7213128621579326,
+    "volume": 532382883.0,
+    "expected_profit": 54887876.3683681,
+    "realized_profit": 55855034.7,
+    "share_pti_gt50": 0.1498316748098755,
+    "share_pti_gt80": 0.00984493147199851,
+    "default_rate_approved": 0.030432743051483524,
+    "default_rate_pti_gt50": 0.023525280898876403,
+    "avg_amount_in_incomes": 4.379383135921191,
+    "lp_profit": 54899041.09339256,
+    "dual50": 0.10516098760063647,
+    "dual80": 0.021087379530493458,
+    "variables": 102815,
+    "int_profit": 54887876.3683681,
+    "gap_vs_lp_bound": 0.0002033683066607422
+   },
+   "opt[lgb_mono]": {
+    "approval_rate": 0.7392039927251195,
+    "volume": 533369532.0,
+    "expected_profit": 55834383.80143579,
+    "realized_profit": 56502651.36,
+    "share_pti_gt50": 0.14996159173186518,
+    "share_pti_gt80": 0.009979411422398233,
+    "default_rate_approved": 0.027865194255306976,
+    "default_rate_pti_gt50": 0.0228310502283105,
+    "avg_amount_in_incomes": 4.30176803799279,
+    "lp_profit": 55836909.31901371,
+    "dual50": 0.10870877122609973,
+    "dual80": 0.01822389356865892,
+    "variables": 105662,
+    "int_profit": 55834383.80143579,
+    "gap_vs_lp_bound": 4.523025376435706e-05
+   },
+   "opt[lgb_free]": {
+    "approval_rate": 0.7298143213636171,
+    "volume": 530363900.0,
+    "expected_profit": 55384417.68927224,
+    "realized_profit": 56408973.78,
+    "share_pti_gt50": 0.1499545161350537,
+    "share_pti_gt80": 0.009966696451247908,
+    "default_rate_approved": 0.027122573167197912,
+    "default_rate_pti_gt50": 0.021249603552172536,
+    "avg_amount_in_incomes": 4.356244566792234,
+    "lp_profit": 55387331.80862829,
+    "dual50": 0.1066456968783652,
+    "dual80": 0.01933449644114881,
+    "variables": 103804,
+    "int_profit": 55384417.68927224,
+    "gap_vs_lp_bound": 5.261346342011592e-05
+   },
+   "fixed_6x+quota_cut[lgb_mono]": {
+    "approval_rate": 0.30757518081461743,
+    "volume": 316801284.0,
+    "expected_profit": 33925659.920621194,
+    "realized_profit": 33938990.82,
+    "share_pti_gt50": 0.1499331044377964,
+    "share_pti_gt80": 0.006609386090745769,
+    "default_rate_approved": 0.025302530253025302,
+    "default_rate_pti_gt50": 0.0028763183125599234,
+    "avg_amount_in_incomes": 6.0
+   },
+   "pti_cap_50[lgb_mono]": {
+    "approval_rate": 0.600262234065051,
+    "volume": 453384588.0,
+    "expected_profit": 47331496.58989377,
+    "realized_profit": 47766565.98,
+    "share_pti_gt50": 0.0,
+    "share_pti_gt80": 0.0,
+    "default_rate_approved": 0.0290304396843292,
+    "default_rate_pti_gt50": NaN,
+    "avg_amount_in_incomes": 4.333709131905299
+   },
+   "opt_Q3_2026_limits[lgb_mono]": {
+    "approval_rate": 0.7560800236856575,
+    "volume": 552857601.0,
+    "expected_profit": 57780451.42468004,
+    "realized_profit": 58600838.099999994,
+    "share_pti_gt50": 0.17992519741082477,
+    "share_pti_gt80": 0.029964853463233836,
+    "default_rate_approved": 0.027634817632579994,
+    "default_rate_pti_gt50": 0.02225841476655809,
+    "avg_amount_in_incomes": 4.463246811367196,
+    "lp_profit": 57785629.88316522,
+    "dual50": 0.10633242040332881,
+    "dual80": 0.020149665785741278,
+    "variables": 105662,
+    "int_profit": 57780451.42468004,
+    "gap_vs_lp_bound": 8.961498724940434e-05
+   }
+  },
+  "applicants": 23643,
+  "quota_curve": [
+   {
+    "q50": 0.0,
+    "lp_profit": 47332531.9812066,
+    "dual50": 0.11719409282700421
+   },
+   {
+    "q50": 0.05,
+    "lp_profit": 50027027.80867579,
+    "dual50": 0.11259084644318151
+   },
+   {
+    "q50": 0.1,
+    "lp_profit": 52860908.631089784,
+    "dual50": 0.11866500886841172
+   },
+   {
+    "q50": 0.15,
+    "lp_profit": 55836909.31901371,
+    "dual50": 0.10870877122609973
+   },
+   {
+    "q50": 0.16,
+    "lp_profit": 56414897.44945943,
+    "dual50": 0.10475805606033849
+   },
+   {
+    "q50": 0.18,
+    "lp_profit": 57533423.08772248,
+    "dual50": 0.102157657790346
+   },
+   {
+    "q50": 0.25,
+    "lp_profit": 61542888.07721629,
+    "dual50": 0.09157993099157195
+   },
+   {
+    "q50": 0.4,
+    "lp_profit": 70069433.05944575,
+    "dual50": 0.08190877448599646
+   },
+   {
+    "q50": 1.0,
+    "lp_profit": 110924025.39403984,
+    "dual50": 0.0
+   }
+  ],
+  "price_of_1pp_quota": {
+   "dual_estimate": 579819.4643315988,
+   "finite_difference": 577988.1304457262,
+   "share_of_profit": 0.010351363237952507
+  }
+ },
+ "income_regimes": {
+  "assumptions": {
+   "p_white": 0.78,
+   "p_zero": 0.07,
+   "partial": [
+    0.2,
+    0.8
+   ],
+   "kappa": 1.0,
+   "haircut": 0.9,
+   "known": 0.3,
+   "dropoff": 0.1,
+   "sigma": 0.15,
+   "seed": 11
+  },
+  "regional_income_R": 5500.0,
+  "share_capped_by_regional_income": 0.49312692974664807,
+  "share_known_official": 0.29814321363617136,
+  "regimes": {
+   "2025": {
+    "approval_rate": 0.7392039927251195,
+    "volume": 533369532.0,
+    "expected_profit": 55834383.80143579,
+    "realized_profit": 56502651.36,
+    "share_pti_gt50": 0.14996159173186518,
+    "share_pti_gt80": 0.009979411422398233,
+    "default_rate_approved": 0.027865194255306976,
+    "default_rate_pti_gt50": 0.0228310502283105,
+    "avg_amount_in_incomes": 4.30176803799279,
+    "lp_profit": 55836909.31901371,
+    "dual50": 0.10870877122609973,
+    "dual80": 0.01822389356865892,
+    "gap_vs_lp_bound": 4.523025376435706e-05
+   },
+   "2026H2_no_ask": {
+    "approval_rate": 0.5106373979613417,
+    "volume": 272680084.0,
+    "expected_profit": 28920188.764984354,
+    "realized_profit": 28867289.46,
+    "share_pti_gt50": 0.14989831820647379,
+    "share_pti_gt80": 0.009986706619908478,
+    "default_rate_approved": 0.02650542532924708,
+    "default_rate_pti_gt50": 0.010758196721311475,
+    "avg_amount_in_incomes": 3.8649879897291477,
+    "lp_profit": 28923943.5807246,
+    "dual50": 0.13210095488304086,
+    "dual80": 0.0057641989921100815,
+    "gap_vs_lp_bound": 0.00012981686711450362
+   },
+   "2026H2_ask_all": {
+    "approval_rate": 0.6291925728545447,
+    "volume": 437246198.0,
+    "expected_profit": 46034638.02715298,
+    "realized_profit": 46385360.34,
+    "share_pti_gt50": 0.14987189436922216,
+    "share_pti_gt80": 0.009892467950058654,
+    "default_rate_approved": 0.026956171013713365,
+    "default_rate_pti_gt50": 0.017498138495904692,
+    "avg_amount_in_incomes": 4.199112664694811,
+    "lp_profit": 46042214.816349804,
+    "dual50": 0.11748035904673673,
+    "dual80": 0.01443771772066596,
+    "gap_vs_lp_bound": 0.0001645617880688043,
+    "share_asked": 0.7018567863638286,
+    "share_lost": 0.07088778919764835
+   },
+   "2026H2_targeted": {
+    "approval_rate": 0.6563464873324029,
+    "volume": 434883793.0,
+    "expected_profit": 45747940.39100185,
+    "realized_profit": 46061222.75999999,
+    "share_pti_gt50": 0.14985441179685444,
+    "share_pti_gt80": 0.009841951042769718,
+    "default_rate_approved": 0.027000902178115738,
+    "default_rate_pti_gt50": 0.019284603421461897,
+    "avg_amount_in_incomes": 4.090153370279675,
+    "lp_profit": 45756393.88423,
+    "dual50": 0.10875806533722386,
+    "dual80": 0.022413893014209645,
+    "gap_vs_lp_bound": 0.00018474998815555483,
+    "share_asked": 0.19917100198790338,
+    "share_lost": 0.019371484160216553
+   },
+   "2026H2_oracle": {
+    "approval_rate": 0.6615488728164785,
+    "volume": 445374442.0,
+    "expected_profit": 46723292.510465115,
+    "realized_profit": 47146757.94,
+    "share_pti_gt50": 0.14965688578959813,
+    "share_pti_gt80": 0.00991762791812827,
+    "default_rate_approved": 0.027427913816252158,
+    "default_rate_pti_gt50": 0.020195439739413682,
+    "avg_amount_in_incomes": 4.160092065724698,
+    "lp_profit": 46744070.26707654,
+    "dual50": 0.10009370412117566,
+    "dual80": 0.029612544356293968,
+    "gap_vs_lp_bound": 0.0004445003717627944,
+    "share_asked": 0.2360106585458698,
+    "share_lost": 0.023643361671530687
+   },
+   "2027H2": {
+    "approval_rate": 0.5798756502981856,
+    "volume": 410686008.0,
+    "expected_profit": 43218236.17128976,
+    "realized_profit": 43635799.5,
+    "share_pti_gt50": 0.14998879143698512,
+    "share_pti_gt80": 0.00999058141761674,
+    "default_rate_approved": 0.02662290299051787,
+    "default_rate_pti_gt50": 0.01661631419939577,
+    "avg_amount_in_incomes": 4.134062727935813,
+    "lp_profit": 43218840.18027836,
+    "dual50": 0.11396263447270329,
+    "dual80": 0.02053116517697619,
+    "gap_vs_lp_bound": 1.3975594580614664e-05,
+    "share_lost": 0.07088778919764835,
+    "share_no_official_income": 0.06923825233684389
+   },
+   "2027H2_no_dropoff": {
+    "approval_rate": 0.6239901873704691,
+    "volume": 441118814.0,
+    "expected_profit": 46424152.35459467,
+    "realized_profit": 46776221.64,
+    "share_pti_gt50": 0.14994220582031217,
+    "share_pti_gt80": 0.00998112041532647,
+    "default_rate_approved": 0.027113129532976343,
+    "default_rate_pti_gt50": 0.01795142555438226,
+    "avg_amount_in_incomes": 4.128380668338643,
+    "lp_profit": 46427228.71581225,
+    "dual50": 0.1139626344727033,
+    "dual80": 0.020531165176976188,
+    "gap_vs_lp_bound": 6.62620040582561e-05,
+    "share_lost": 0.0,
+    "share_no_official_income": 0.06923825233684389
+   }
+  },
+  "deltas": {
+   "2026H2_no_ask_vs_2025": -0.482036215034925,
+   "2026H2_targeted_vs_no_ask": 0.5818686649235154,
+   "2026H2_ask_all_vs_no_ask": 0.5917820731132384,
+   "2026H2_oracle_vs_no_ask": 0.6155943133758586,
+   "targeted_captures_share_of_oracle_gain": 0.945214489933484,
+   "2027H2_vs_2025": -0.22595660184972988,
+   "2027H2_no_dropoff_vs_2025": -0.1685382878103714,
+   "quota_price_2026H2_vs_2025": 1.2151821181778286,
+   "quota_price_2027H2_vs_2025": 1.048329708701023
+  },
+  "examples": [
+   {
+    "declared_income": 8000.0,
+    "simplified_share_s": 0.61875,
+    "pti_reg_no_ask": 0.3614566164693508,
+    "amount_no_ask_in_incomes": 4.0,
+    "amount_after_confirmation_in_incomes": 6.0,
+    "pti_reg_after_confirmation": 0.3354769221606162,
+    "pd": 0.04094223219293326
+   },
+   {
+    "declared_income": 5600.0,
+    "simplified_share_s": 0.8839285714285714,
+    "pti_reg_no_ask": 0.4193868087339697,
+    "amount_no_ask_in_incomes": 2.0,
+    "amount_after_confirmation_in_incomes": 4.0,
+    "pti_reg_after_confirmation": 0.4825336234404108,
+    "pd": 0.0640096618357488
+   },
+   {
+    "declared_income": 6600.0,
+    "simplified_share_s": 0.75,
+    "pti_reg_no_ask": null,
+    "amount_no_ask_in_incomes": 0.0,
+    "amount_after_confirmation_in_incomes": 2.0,
+    "pti_reg_after_confirmation": 0.4102652707202054,
+    "pd": 0.022979985174203115
+   },
+   {
+    "declared_income": 10500.0,
+    "simplified_share_s": 0.4714285714285715,
+    "pti_reg_no_ask": 0.3093202481943751,
+    "amount_no_ask_in_incomes": 2.0,
+    "amount_after_confirmation_in_incomes": 6.0,
+    "pti_reg_after_confirmation": 0.3694736841606162,
+    "pd": 0.008849557522123894
+   }
+  ]
+ },
+ "income_sensitivity": [
+  {
+   "p_white": 0.6,
+   "kappa": 0.8,
+   "2026H2_no_ask_vs_2025": -0.5825143592001223,
+   "targeted_vs_no_ask": 0.6801098244417845,
+   "share_asked": 0.19553356173074482,
+   "2027H2_vs_2025": -0.3552182318759336,
+   "quota_price_2027H2_vs_2025": 1.1554812075409615
+  },
+  {
+   "p_white": 0.6,
+   "kappa": 1.0,
+   "2026H2_no_ask_vs_2025": -0.5087641950854931,
+   "targeted_vs_no_ask": 0.48892826084095686,
+   "share_asked": 0.16296578268409254,
+   "2027H2_vs_2025": -0.3552182318759336,
+   "quota_price_2027H2_vs_2025": 1.1554812075409615
+  },
+  {
+   "p_white": 0.6,
+   "kappa": 1.25,
+   "2026H2_no_ask_vs_2025": -0.4338286176789231,
+   "targeted_vs_no_ask": 0.35064559660417016,
+   "share_asked": 0.13318952755572475,
+   "2027H2_vs_2025": -0.3552182318759336,
+   "quota_price_2027H2_vs_2025": 1.1554812075409615
+  },
+  {
+   "p_white": 0.78,
+   "kappa": 0.8,
+   "2026H2_no_ask_vs_2025": -0.5498224979513862,
+   "targeted_vs_no_ask": 0.779081860716565,
+   "share_asked": 0.2368565748847439,
+   "2027H2_vs_2025": -0.22595660184972988,
+   "quota_price_2027H2_vs_2025": 1.048329708701023
+  },
+  {
+   "p_white": 0.78,
+   "kappa": 1.0,
+   "2026H2_no_ask_vs_2025": -0.482036215034925,
+   "targeted_vs_no_ask": 0.5818686649235154,
+   "share_asked": 0.19917100198790338,
+   "2027H2_vs_2025": -0.22595660184972988,
+   "quota_price_2027H2_vs_2025": 1.048329708701023
+  },
+  {
+   "p_white": 0.78,
+   "kappa": 1.25,
+   "2026H2_no_ask_vs_2025": -0.4115715423861621,
+   "targeted_vs_no_ask": 0.42590920926719456,
+   "share_asked": 0.162331345429937,
+   "2027H2_vs_2025": -0.22595660184972988,
+   "quota_price_2027H2_vs_2025": 1.048329708701023
+  },
+  {
+   "p_white": 0.9,
+   "kappa": 0.8,
+   "2026H2_no_ask_vs_2025": -0.5184396612023343,
+   "targeted_vs_no_ask": 0.7760117328501879,
+   "share_asked": 0.26028845747155605,
+   "2027H2_vs_2025": -0.15129397542905665,
+   "quota_price_2027H2_vs_2025": 1.000662304368399
+  },
+  {
+   "p_white": 0.9,
+   "kappa": 1.0,
+   "2026H2_no_ask_vs_2025": -0.45247344869828376,
+   "targeted_vs_no_ask": 0.5931444828648846,
+   "share_asked": 0.23317683881064163,
+   "2027H2_vs_2025": -0.15129397542905665,
+   "quota_price_2027H2_vs_2025": 1.000662304368399
+  },
+  {
+   "p_white": 0.9,
+   "kappa": 1.25,
+   "2026H2_no_ask_vs_2025": -0.3847781004284042,
+   "targeted_vs_no_ask": 0.4329115468232221,
+   "share_asked": 0.18161823795626614,
+   "2027H2_vs_2025": -0.15129397542905665,
+   "quota_price_2027H2_vs_2025": 1.000662304368399
+  }
+ ],
+ "income_dropoff": [
+  {
+   "dropoff": 0.05,
+   "ask_all_profit": 47794384.654140115,
+   "ask_all_share_asked": 0.7018567863638286,
+   "ask_all_share_lost": 0.03442879499217527,
+   "targeted_profit": 46898411.715011746,
+   "targeted_share_asked": 0.1992132978048471,
+   "targeted_share_lost": 0.00922048809372753,
+   "targeted_vs_ask_all": -0.01874640599752453,
+   "targeted_vs_no_ask": 0.6216495713815966,
+   "ask_all_vs_no_ask": 0.6526304528139193,
+   "2027H2_vs_2025": -0.1967392655337239
+  },
+  {
+   "dropoff": 0.1,
+   "ask_all_profit": 46034638.02715298,
+   "ask_all_share_asked": 0.7018567863638286,
+   "ask_all_share_lost": 0.07088778919764835,
+   "targeted_profit": 45747940.39100185,
+   "targeted_share_asked": 0.19917100198790338,
+   "targeted_share_lost": 0.019371484160216553,
+   "targeted_vs_ask_all": -0.006227867719564184,
+   "targeted_vs_no_ask": 0.5818686649235154,
+   "ask_all_vs_no_ask": 0.5917820731132384,
+   "2027H2_vs_2025": -0.22595660184972988
+  },
+  {
+   "dropoff": 0.2,
+   "ask_all_profit": 42534151.12386993,
+   "ask_all_share_asked": 0.7018567863638286,
+   "ask_all_share_lost": 0.13932242101256187,
+   "targeted_profit": 43339999.99569946,
+   "targeted_share_asked": 0.19870574800152266,
+   "targeted_share_lost": 0.03925051812375756,
+   "targeted_vs_ask_all": 0.018945925815768483,
+   "targeted_vs_no_ask": 0.49860709236359324,
+   "ask_all_vs_no_ask": 0.47074251380298504,
+   "2027H2_vs_2025": -0.28427766150771405
+  },
+  {
+   "dropoff": 0.3,
+   "ask_all_profit": 38789850.51657532,
+   "ask_all_share_asked": 0.7018567863638286,
+   "ask_all_share_lost": 0.21080235164742206,
+   "targeted_profit": 40735021.17872718,
+   "targeted_share_asked": 0.19574504081546334,
+   "targeted_share_lost": 0.059044960453411156,
+   "targeted_vs_ask_all": 0.050146382010950674,
+   "targeted_vs_no_ask": 0.40853234084169765,
+   "ask_all_vs_no_ask": 0.3412723835171103,
+   "2027H2_vs_2025": -0.347945096059299
+  }
+ ],
+ "online": {
+  "stationary": {
+   "applicants_A": 11821,
+   "applicants_B": 11822,
+   "limits_A": [
+    0.15,
+    0.01
+   ],
+   "limits_B": [
+    0.15,
+    0.01
+   ],
+   "lambda0": [
+    0.1084951029268191,
+    0.018376513782430798
+   ],
+   "eta0": 0.1,
+   "eta_scale": 0.10673776054289869,
+   "permutations": 20,
+   "order": "random",
+   "share_high_demand_B": 0.8974792759262392,
+   "hindsight": {
+    "approval_rate": 0.7316866858399594,
+    "volume": 264920574.0,
+    "expected_profit": 27730557.739289023,
+    "realized_profit": 28291774.68,
+    "share_pti_gt50": 0.14976521227075404,
+    "share_pti_gt80": 0.009853323056743793,
+    "default_rate_approved": 0.026358381502890174,
+    "default_rate_pti_gt50": 0.023052959501557634,
+    "avg_amount_in_incomes": 4.313988439306359,
+    "compliant": true,
+    "lp_bound": 27738259.38297457,
+    "gap_vs_lp_bound": 0.0002776541807909171,
+    "dual50": 0.10870877122609972,
+    "dual80": 0.018223893568658937
+   },
+   "pti_cap_50": {
+    "approval_rate": 0.5959228556927761,
+    "volume": 225244688.0,
+    "expected_profit": 23493133.04619313,
+    "realized_profit": 24029168.7,
+    "share_pti_gt50": 0.0,
+    "share_pti_gt80": 0.0,
+    "default_rate_approved": 0.02711142654364798,
+    "default_rate_pti_gt50": NaN,
+    "avg_amount_in_incomes": 4.313981547196593,
+    "compliant": true,
+    "pct_of_hindsight_lp": 0.8469577244134125
+   },
+   "policies": {
+    "fcfs": {
+     "runs": 20,
+     "expected_profit_mean": 26102537.983428106,
+     "expected_profit_std": 26799.42014051964,
+     "pct_of_hindsight_lp_mean": 0.9410301354182862,
+     "pct_of_hindsight_lp_min": 0.9394214174367167,
+     "realized_profit_mean": 26852211.1065,
+     "compliance_rate": 1.0,
+     "share_pti_gt50_max": 0.1499960339550145,
+     "share_pti_gt80_max": 0.009996134193765025,
+     "approval_rate_mean": 0.7368507866689223,
+     "default_rate_pti_gt50_mean": 0.03990222957717898,
+     "blocked_share_mean": 0.8799272542716968,
+     "final_lambda50_mean": 0.0,
+     "final_lambda80_mean": 0.0
+    },
+    "static_price": {
+     "runs": 20,
+     "expected_profit_mean": 27648381.980491627,
+     "expected_profit_std": 41520.78035618922,
+     "pct_of_hindsight_lp_mean": 0.9967598038059263,
+     "pct_of_hindsight_lp_min": 0.9933458172845141,
+     "realized_profit_mean": 28200125.132999998,
+     "compliance_rate": 1.0,
+     "share_pti_gt50_max": 0.14974904944986656,
+     "share_pti_gt80_max": 0.00901751204094289,
+     "approval_rate_mean": 0.738978176281509,
+     "default_rate_pti_gt50_mean": 0.025957336064203567,
+     "blocked_share_mean": 0.008365758754863811,
+     "final_lambda50_mean": 0.1084951029268191,
+     "final_lambda80_mean": 0.01837651378243079
+    },
+    "adaptive_price": {
+     "runs": 20,
+     "expected_profit_mean": 27639071.69532814,
+     "expected_profit_std": 15469.055299982721,
+     "pct_of_hindsight_lp_mean": 0.9964241560266285,
+     "pct_of_hindsight_lp_min": 0.9954236586084543,
+     "realized_profit_mean": 28209562.188000005,
+     "compliance_rate": 1.0,
+     "share_pti_gt50_max": 0.14940729733914834,
+     "share_pti_gt80_max": 0.009795897026459891,
+     "approval_rate_mean": 0.7245051598714262,
+     "default_rate_pti_gt50_mean": 0.025090364052481773,
+     "blocked_share_mean": 0.0008754863813229572,
+     "final_lambda50_mean": 0.10839615848175466,
+     "final_lambda80_mean": 0.024136284941205444
+    },
+    "adaptive_price_cold_start": {
+     "runs": 20,
+     "expected_profit_mean": 27641884.17225812,
+     "expected_profit_std": 12963.958399615252,
+     "pct_of_hindsight_lp_mean": 0.9965255494446922,
+     "pct_of_hindsight_lp_min": 0.9957161984884486,
+     "realized_profit_mean": 28215363.027,
+     "compliance_rate": 1.0,
+     "share_pti_gt50_max": 0.1496234682027777,
+     "share_pti_gt80_max": 0.00978874460163568,
+     "approval_rate_mean": 0.7246743359837591,
+     "default_rate_pti_gt50_mean": 0.024898877184270394,
+     "blocked_share_mean": 0.002364236169852817,
+     "final_lambda50_mean": 0.10852200392608449,
+     "final_lambda80_mean": 0.024528531302385918
+    },
+    "static_price_no_guard": {
+     "runs": 20,
+     "expected_profit_mean": 27928001.30683918,
+     "expected_profit_std": 3.822067201454766e-09,
+     "pct_of_hindsight_lp_mean": 1.0068404408959082,
+     "pct_of_hindsight_lp_min": 1.0068404408959084,
+     "realized_profit_mean": 28489143.48,
+     "compliance_rate": 0.0,
+     "share_pti_gt50_max": 0.15660106489517936,
+     "share_pti_gt80_max": 0.009617153829124462,
+     "approval_rate_mean": 0.742598545085434,
+     "default_rate_pti_gt50_mean": 0.025951557093425604,
+     "blocked_share_mean": 0.0,
+     "final_lambda50_mean": 0.1084951029268191,
+     "final_lambda80_mean": 0.01837651378243079
+    },
+    "adaptive_price_no_guard": {
+     "runs": 20,
+     "expected_profit_mean": 27678102.094500042,
+     "expected_profit_std": 11861.74221220333,
+     "pct_of_hindsight_lp_mean": 0.9978312522194001,
+     "pct_of_hindsight_lp_min": 0.9972230411550339,
+     "realized_profit_mean": 28238496.912,
+     "compliance_rate": 0.05,
+     "share_pti_gt50_max": 0.15049081333907857,
+     "share_pti_gt80_max": 0.010475863816291368,
+     "approval_rate_mean": 0.7247166300118423,
+     "default_rate_pti_gt50_mean": 0.025082606213397772,
+     "blocked_share_mean": 0.0,
+     "final_lambda50_mean": 0.10839615848175466,
+     "final_lambda80_mean": 0.024136284941205444
+    }
+   }
+  },
+  "limits_tightened_Q3_to_Q4_2026": {
+   "applicants_A": 11821,
+   "applicants_B": 11822,
+   "limits_A": [
+    0.18,
+    0.03
+   ],
+   "limits_B": [
+    0.15,
+    0.01
+   ],
+   "lambda0": [
+    0.10379008039094088,
+    0.022467569618693534
+   ],
+   "eta0": 0.05,
+   "eta_scale": 0.10673776054289869,
+   "permutations": 20,
+   "order": "random",
+   "share_high_demand_B": 0.8974792759262392,
+   "hindsight": {
+    "approval_rate": 0.7316866858399594,
+    "volume": 264920574.0,
+    "expected_profit": 27730557.739289023,
+    "realized_profit": 28291774.68,
+    "share_pti_gt50": 0.14976521227075404,
+    "share_pti_gt80": 0.009853323056743793,
+    "default_rate_approved": 0.026358381502890174,
+    "default_rate_pti_gt50": 0.023052959501557634,
+    "avg_amount_in_incomes": 4.313988439306359,
+    "compliant": true,
+    "lp_bound": 27738259.38297457,
+    "gap_vs_lp_bound": 0.0002776541807909171,
+    "dual50": 0.10870877122609972,
+    "dual80": 0.018223893568658937
+   },
+   "pti_cap_50": {
+    "approval_rate": 0.5959228556927761,
+    "volume": 225244688.0,
+    "expected_profit": 23493133.04619313,
+    "realized_profit": 24029168.7,
+    "share_pti_gt50": 0.0,
+    "share_pti_gt80": 0.0,
+    "default_rate_approved": 0.02711142654364798,
+    "default_rate_pti_gt50": NaN,
+    "avg_amount_in_incomes": 4.313981547196593,
+    "compliant": true,
+    "pct_of_hindsight_lp": 0.8469577244134125
+   },
+   "policies": {
+    "fcfs": {
+     "runs": 20,
+     "expected_profit_mean": 26102537.983428106,
+     "expected_profit_std": 26799.42014051964,
+     "pct_of_hindsight_lp_mean": 0.9410301354182862,
+     "pct_of_hindsight_lp_min": 0.9394214174367167,
+     "realized_profit_mean": 26852211.1065,
+     "compliance_rate": 1.0,
+     "share_pti_gt50_max": 0.1499960339550145,
+     "share_pti_gt80_max": 0.009996134193765025,
+     "approval_rate_mean": 0.7368507866689223,
+     "default_rate_pti_gt50_mean": 0.03990222957717898,
+     "blocked_share_mean": 0.8799272542716968,
+     "final_lambda50_mean": 0.0,
+     "final_lambda80_mean": 0.0
+    },
+    "static_price": {
+     "runs": 20,
+     "expected_profit_mean": 27636542.451879404,
+     "expected_profit_std": 33912.63294320502,
+     "pct_of_hindsight_lp_mean": 0.9963329735405966,
+     "pct_of_hindsight_lp_min": 0.9932029736864693,
+     "realized_profit_mean": 28195264.452,
+     "compliance_rate": 1.0,
+     "share_pti_gt50_max": 0.14993681928594857,
+     "share_pti_gt80_max": 0.007325631055410613,
+     "approval_rate_mean": 0.7375697851463372,
+     "default_rate_pti_gt50_mean": 0.025857829971212797,
+     "blocked_share_mean": 0.011677381153781087,
+     "final_lambda50_mean": 0.10379008039094088,
+     "final_lambda80_mean": 0.02246756961869354
+    },
+    "adaptive_price": {
+     "runs": 20,
+     "expected_profit_mean": 27659577.796734065,
+     "expected_profit_std": 14976.929846221785,
+     "pct_of_hindsight_lp_mean": 0.9971634274107049,
+     "pct_of_hindsight_lp_min": 0.99634551051475,
+     "realized_profit_mean": 28223865.839999996,
+     "compliance_rate": 1.0,
+     "share_pti_gt50_max": 0.14953585537815056,
+     "share_pti_gt80_max": 0.009834955339777946,
+     "approval_rate_mean": 0.7277279648113686,
+     "default_rate_pti_gt50_mean": 0.024090733242441376,
+     "blocked_share_mean": 0.0015479614278463881,
+     "final_lambda50_mean": 0.10832659292283227,
+     "final_lambda80_mean": 0.02156913079611
+    },
+    "adaptive_price_cold_start": {
+     "runs": 20,
+     "expected_profit_mean": 27654621.13613249,
+     "expected_profit_std": 14894.684894691323,
+     "pct_of_hindsight_lp_mean": 0.9969847334078427,
+     "pct_of_hindsight_lp_min": 0.9961190969663164,
+     "realized_profit_mean": 28211680.079999994,
+     "compliance_rate": 1.0,
+     "share_pti_gt50_max": 0.14948135251038205,
+     "share_pti_gt80_max": 0.009576710593729013,
+     "approval_rate_mean": 0.7283073929961091,
+     "default_rate_pti_gt50_mean": 0.024447208095690707,
+     "blocked_share_mean": 0.004326679072914904,
+     "final_lambda50_mean": 0.10809607399134269,
+     "final_lambda80_mean": 0.02149736120317109
+    },
+    "static_price_no_guard": {
+     "runs": 20,
+     "expected_profit_mean": 28022345.353344966,
+     "expected_profit_std": 3.822067201454766e-09,
+     "pct_of_hindsight_lp_mean": 1.0102416653636443,
+     "pct_of_hindsight_lp_min": 1.0102416653636443,
+     "realized_profit_mean": 28592256.839999996,
+     "compliance_rate": 0.0,
+     "share_pti_gt50_max": 0.1602617340056826,
+     "share_pti_gt80_max": 0.007404574702223466,
+     "approval_rate_mean": 0.742598545085434,
+     "default_rate_pti_gt50_mean": 0.025951557093425604,
+     "blocked_share_mean": 0.0,
+     "final_lambda50_mean": 0.10379008039094088,
+     "final_lambda80_mean": 0.02246756961869354
+    },
+    "adaptive_price_no_guard": {
+     "runs": 20,
+     "expected_profit_mean": 27717012.951052345,
+     "expected_profit_std": 13162.794282320872,
+     "pct_of_hindsight_lp_mean": 0.9992340387466683,
+     "pct_of_hindsight_lp_min": 0.9983408865407817,
+     "realized_profit_mean": 28284712.47,
+     "compliance_rate": 0.05,
+     "share_pti_gt50_max": 0.15108012693527575,
+     "share_pti_gt80_max": 0.010319349237701274,
+     "approval_rate_mean": 0.7282354931483674,
+     "default_rate_pti_gt50_mean": 0.02406243786382297,
+     "blocked_share_mean": 0.0,
+     "final_lambda50_mean": 0.10832659292283227,
+     "final_lambda80_mean": 0.02156913079611
+    }
+   }
+  },
+  "income_rules_2026H2": {
+   "applicants_A": 11821,
+   "applicants_B": 11822,
+   "limits_A": [
+    0.15,
+    0.01
+   ],
+   "limits_B": [
+    0.15,
+    0.01
+   ],
+   "lambda0": [
+    0.1084951029268191,
+    0.018376513782430798
+   ],
+   "eta0": 0.1,
+   "eta_scale": 0.10673776054289869,
+   "permutations": 20,
+   "order": "random",
+   "share_high_demand_B": 0.9000169176112333,
+   "hindsight": {
+    "approval_rate": 0.5054982236508205,
+    "volume": 135689292.0,
+    "expected_profit": 14385948.977189973,
+    "realized_profit": 14642837.58,
+    "share_pti_gt50": 0.1493694727215468,
+    "share_pti_gt80": 0.009384262982225599,
+    "default_rate_approved": 0.0249330655957162,
+    "default_rate_pti_gt50": 0.009365244536940686,
+    "avg_amount_in_incomes": 3.8654618473895583,
+    "compliant": true,
+    "lp_bound": 14397746.896374496,
+    "gap_vs_lp_bound": 0.0008194281556299301,
+    "dual50": 0.1306973465671178,
+    "dual80": 0.006969317243155129
+   },
+   "pti_cap_50": {
+    "approval_rate": 0.4242091016748435,
+    "volume": 115421454.0,
+    "expected_profit": 12051111.25951938,
+    "realized_profit": 12292849.98,
+    "share_pti_gt50": 0.0,
+    "share_pti_gt80": 0.0,
+    "default_rate_approved": 0.027916251246261216,
+    "default_rate_pti_gt50": NaN,
+    "avg_amount_in_incomes": 4.0681954137587235,
+    "compliant": true,
+    "pct_of_hindsight_lp": 0.8370136901457809
+   },
+   "policies": {
+    "fcfs": {
+     "runs": 20,
+     "expected_profit_mean": 13571461.90064302,
+     "expected_profit_std": 15631.32910624059,
+     "pct_of_hindsight_lp_mean": 0.9426101179803664,
+     "pct_of_hindsight_lp_min": 0.9408269065162204,
+     "realized_profit_mean": 13912891.8495,
+     "compliance_rate": 1.0,
+     "share_pti_gt50_max": 0.1499966050691991,
+     "share_pti_gt80_max": 0.00999655822026018,
+     "approval_rate_mean": 0.5386398240568433,
+     "default_rate_pti_gt50_mean": 0.037853145584242145,
+     "blocked_share_mean": 0.8916215530367111,
+     "final_lambda50_mean": 0.0,
+     "final_lambda80_mean": 0.0
+    },
+    "static_price": {
+     "runs": 20,
+     "expected_profit_mean": 14261418.05626871,
+     "expected_profit_std": 3569.3190733158776,
+     "pct_of_hindsight_lp_mean": 0.990531237902222,
+     "pct_of_hindsight_lp_min": 0.9900454730822809,
+     "realized_profit_mean": 14532991.938000003,
+     "compliance_rate": 1.0,
+     "share_pti_gt50_max": 0.14999221989770387,
+     "share_pti_gt80_max": 0.009989630727970059,
+     "approval_rate_mean": 0.5445313821688378,
+     "default_rate_pti_gt50_mean": 0.020000650590757375,
+     "blocked_share_mean": 0.14426070038910505,
+     "final_lambda50_mean": 0.1084951029268191,
+     "final_lambda80_mean": 0.01837651378243079
+    },
+    "adaptive_price": {
+     "runs": 20,
+     "expected_profit_mean": 14334483.656375404,
+     "expected_profit_std": 11257.24116977606,
+     "pct_of_hindsight_lp_mean": 0.9956060319399682,
+     "pct_of_hindsight_lp_min": 0.9939823734288505,
+     "realized_profit_mean": 14594424.191999998,
+     "compliance_rate": 1.0,
+     "share_pti_gt50_max": 0.14914514786118557,
+     "share_pti_gt80_max": 0.009265089608660204,
+     "approval_rate_mean": 0.506276433767552,
+     "default_rate_pti_gt50_mean": 0.01077388180581217,
+     "blocked_share_mean": 0.0011334799526306887,
+     "final_lambda50_mean": 0.13637610727684274,
+     "final_lambda80_mean": 0.021996038523060223
+    },
+    "adaptive_price_cold_start": {
+     "runs": 20,
+     "expected_profit_mean": 14330581.877396744,
+     "expected_profit_std": 18866.628187074668,
+     "pct_of_hindsight_lp_mean": 0.995335032664405,
+     "pct_of_hindsight_lp_min": 0.9913676798508305,
+     "realized_profit_mean": 14590496.613,
+     "compliance_rate": 1.0,
+     "share_pti_gt50_max": 0.1492240080152084,
+     "share_pti_gt80_max": 0.007831576196942799,
+     "approval_rate_mean": 0.5072788022331246,
+     "default_rate_pti_gt50_mean": 0.011095725919323524,
+     "blocked_share_mean": 0.0031805109118592453,
+     "final_lambda50_mean": 0.13575288680525696,
+     "final_lambda80_mean": 0.02077095069775555
+    },
+    "static_price_no_guard": {
+     "runs": 20,
+     "expected_profit_mean": 23122509.82678113,
+     "expected_profit_std": 7.644134402909532e-09,
+     "pct_of_hindsight_lp_mean": 1.6059811297699376,
+     "pct_of_hindsight_lp_min": 1.6059811297699376,
+     "realized_profit_mean": 23510153.459999997,
+     "compliance_rate": 0.0,
+     "share_pti_gt50_max": 0.46153187781632027,
+     "share_pti_gt80_max": 0.2654442720319001,
+     "approval_rate_mean": 0.6551344950093048,
+     "default_rate_pti_gt50_mean": 0.017582417582417582,
+     "blocked_share_mean": 0.0,
+     "final_lambda50_mean": 0.1084951029268191,
+     "final_lambda80_mean": 0.01837651378243079
+    },
+    "adaptive_price_no_guard": {
+     "runs": 20,
+     "expected_profit_mean": 14399980.371169632,
+     "expected_profit_std": 29020.694093579463,
+     "pct_of_hindsight_lp_mean": 1.0001551266883084,
+     "pct_of_hindsight_lp_min": 0.9991822362394073,
+     "realized_profit_mean": 14661942.794999998,
+     "compliance_rate": 0.0,
+     "share_pti_gt50_max": 0.15805847374365992,
+     "share_pti_gt80_max": 0.018059148338803625,
+     "approval_rate_mean": 0.5069742852309254,
+     "default_rate_pti_gt50_mean": 0.010731612713917253,
+     "blocked_share_mean": 0.0,
+     "final_lambda50_mean": 0.13637610727684274,
+     "final_lambda80_mean": 0.021996038523060223
+    }
+   },
+   "trace_first_permutation": {
+    "fcfs": [
+     {
+      "t": 0.0,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": 0.0,
+      "slack80": 0.0
+     },
+     {
+      "t": 0.008289629504313991,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -17493.4,
+      "slack80": -2421.160000000002
+     },
+     {
+      "t": 0.016579259008627983,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -2855.7999999999975,
+      "slack80": -5073.720000000001
+     },
+     {
+      "t": 0.024868888512941972,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -14552.5,
+      "slack80": -3765.5000000000027
+     },
+     {
+      "t": 0.033158518017255965,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -7215.599999999997,
+      "slack80": -2404.640000000002
+     },
+     {
+      "t": 0.04144814752156995,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -2033.9999999999982,
+      "slack80": -2590.000000000002
+     },
+     {
+      "t": 0.049737777025883945,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -93.39999999999964,
+      "slack80": -5903.5599999999995
+     },
+     {
+      "t": 0.05802740653019794,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -6806.499999999992,
+      "slack80": -4693.099999999999
+     },
+     {
+      "t": 0.06631703603451193,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -117.24999999999272,
+      "slack80": -3663.7500000000005
+     },
+     {
+      "t": 0.07460666553882592,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -15392.249999999993,
+      "slack80": -3726.3500000000004
+     },
+     {
+      "t": 0.0828962950431399,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -11065.249999999996,
+      "slack80": -6092.55
+     },
+     {
+      "t": 0.0911859245474539,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -16201.450000000006,
+      "slack80": -972.430000000003
+     },
+     {
+      "t": 0.09947555405176789,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -462.4000000000051,
+      "slack80": -1359.3600000000035
+     },
+     {
+      "t": 0.10776518355608188,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -6574.400000000007,
+      "slack80": -4433.760000000005
+     },
+     {
+      "t": 0.11605481306039588,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -4648.400000000007,
+      "slack80": -4171.360000000004
+     },
+     {
+      "t": 0.12434444256470986,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -12033.200000000004,
+      "slack80": -2364.480000000003
+     },
+     {
+      "t": 0.13263407206902386,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -7295.050000000007,
+      "slack80": -3044.270000000004
+     },
+     {
+      "t": 0.14092370157333783,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -27664.850000000006,
+      "slack80": -3031.9900000000034
+     },
+     {
+      "t": 0.14921333107765183,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -2118.0500000000116,
+      "slack80": -2541.6700000000023
+     },
+     {
+      "t": 0.15750296058196583,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -7432.300000000012,
+      "slack80": -3305.6200000000026
+     },
+     {
+      "t": 0.1657925900862798,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -5539.750000000018,
+      "slack80": -10468.850000000002
+     },
+     {
+      "t": 0.1740822195905938,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -6143.850000000022,
+      "slack80": -6429.790000000003
+     },
+     {
+      "t": 0.1823718490949078,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -7521.850000000026,
+      "slack80": -2256.190000000004
+     },
+     {
+      "t": 0.19066147859922178,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -8016.450000000024,
+      "slack80": -5394.630000000005
+     },
+     {
+      "t": 0.19895110810353578,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -4398.450000000023,
+      "slack80": -3129.430000000004
+     },
+     {
+      "t": 0.20724073760784978,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -6380.650000000018,
+      "slack80": -5344.910000000004
+     },
+     {
+      "t": 0.21553036711216375,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -13268.450000000013,
+      "slack80": -2552.630000000002
+     },
+     {
+      "t": 0.22381999661647775,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -7918.000000000017,
+      "slack80": -5343.200000000001
+     },
+     {
+      "t": 0.23210962612079175,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -8835.800000000021,
+      "slack80": -1412.5200000000004
+     },
+     {
+      "t": 0.24039925562510572,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -285.75000000002274,
+      "slack80": -3926.850000000001
+     },
+     {
+      "t": 0.24868888512941972,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -6206.600000000021,
+      "slack80": -2317.2399999999993
+     },
+     {
+      "t": 0.2569785146337337,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -4899.800000000014,
+      "slack80": -2402.9199999999987
+     },
+     {
+      "t": 0.2652681441380477,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -3304.4000000000133,
+      "slack80": -6940.559999999998
+     },
+     {
+      "t": 0.2735577736423617,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -19076.100000000006,
+      "slack80": -8731.339999999997
+     },
+     {
+      "t": 0.28184740314667567,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -97.10000000001037,
+      "slack80": -2491.9399999999973
+     },
+     {
+      "t": 0.29013703265098967,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -22100.500000000007,
+      "slack80": -3819.099999999998
+     },
+     {
+      "t": 0.29842666215530367,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -2612.500000000002,
+      "slack80": -4982.299999999997
+     },
+     {
+      "t": 0.30671629165961767,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -6283.399999999992,
+      "slack80": -2924.359999999999
+     },
+     {
+      "t": 0.31500592116393167,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -5039.79999999999,
+      "slack80": -2042.1200000000026
+     },
+     {
+      "t": 0.32329555066824567,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -1451.499999999991,
+      "slack80": -1757.3000000000018
+     },
+     {
+      "t": 0.3315851801725596,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -14737.899999999987,
+      "slack80": -7355.460000000001
+     },
+     {
+      "t": 0.3398748096768736,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -11656.69999999998,
+      "slack80": -2790.180000000002
+     },
+     {
+      "t": 0.3481644391811876,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -6343.699999999973,
+      "slack80": -2163.180000000002
+     },
+     {
+      "t": 0.3564540686855016,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -11059.799999999972,
+      "slack80": -7703.3200000000015
+     },
+     {
+      "t": 0.3647436981898156,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -17161.69999999997,
+      "slack80": -7236.780000000001
+     },
+     {
+      "t": 0.3730333276941296,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -5715.899999999972,
+      "slack80": -3506.26
+     },
+     {
+      "t": 0.38132295719844356,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -15136.549999999967,
+      "slack80": -2641.170000000002
+     },
+     {
+      "t": 0.38961258670275756,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -5919.549999999969,
+      "slack80": -2926.5700000000015
+     },
+     {
+      "t": 0.39790221620707156,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -12522.049999999967,
+      "slack80": -6464.07
+     },
+     {
+      "t": 0.40619184571138556,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -9012.34999999996,
+      "slack80": -2336.8900000000003
+     },
+     {
+      "t": 0.41448147521569956,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -12693.449999999953,
+      "slack80": -3297.6300000000006
+     },
+     {
+      "t": 0.42277110472001356,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -2873.2999999999447,
+      "slack80": -2124.8200000000006
+     },
+     {
+      "t": 0.4310607342243275,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -10146.499999999953,
+      "slack80": -3847.7
+     },
+     {
+      "t": 0.4393503637286415,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -5667.049999999956,
+      "slack80": -14676.469999999994
+     },
+     {
+      "t": 0.4476399932329555,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -19555.64999999995,
+      "slack80": -8870.909999999994
+     },
+     {
+      "t": 0.4559296227372695,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -8945.34999999995,
+      "slack80": -4816.489999999994
+     },
+     {
+      "t": 0.4642192522415835,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -4136.749999999947,
+      "slack80": -8144.849999999992
+     },
+     {
+      "t": 0.4725088817458975,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -14938.749999999944,
+      "slack80": -6744.449999999991
+     },
+     {
+      "t": 0.48079851125021145,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -13794.99999999994,
+      "slack80": -3937.9999999999914
+     },
+     {
+      "t": 0.48908814075452545,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -2658.599999999934,
+      "slack80": -4817.03999999999
+     },
+     {
+      "t": 0.49737777025883945,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -11714.199999999935,
+      "slack80": -1789.2799999999886
+     },
+     {
+      "t": 0.5056673997631534,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -3183.7999999999374,
+      "slack80": -1751.9199999999876
+     },
+     {
+      "t": 0.5139570292674674,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -16133.499999999933,
+      "slack80": -4285.099999999988
+     },
+     {
+      "t": 0.5222466587717814,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -11968.599999999939,
+      "slack80": -3024.239999999987
+     },
+     {
+      "t": 0.5305362882760954,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -7454.999999999942,
+      "slack80": -5002.799999999983
+     },
+     {
+      "t": 0.5388259177804094,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -11487.799999999941,
+      "slack80": -7816.719999999984
+     },
+     {
+      "t": 0.5471155472847234,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -5722.399999999938,
+      "slack80": -1614.7599999999827
+     },
+     {
+      "t": 0.5554051767890373,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -5365.99999999994,
+      "slack80": -10226.19999999998
+     },
+     {
+      "t": 0.5636948062933513,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -2546.1499999999405,
+      "slack80": -4279.40999999998
+     },
+     {
+      "t": 0.5719844357976653,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -17426.24999999994,
+      "slack80": -2049.1499999999824
+     },
+     {
+      "t": 0.5802740653019793,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -15649.949999999932,
+      "slack80": -5441.5299999999825
+     },
+     {
+      "t": 0.5885636948062933,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -741.4999999999345,
+      "slack80": -3032.6999999999825
+     },
+     {
+      "t": 0.5968533243106073,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -3318.2999999999356,
+      "slack80": -2657.8199999999815
+     },
+     {
+      "t": 0.6051429538149213,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -1605.199999999934,
+      "slack80": -2377.079999999982
+     },
+     {
+      "t": 0.6134325833192353,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -21410.79999999993,
+      "slack80": -6118.51999999998
+     },
+     {
+      "t": 0.6217222128235493,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -21526.49999999993,
+      "slack80": -7663.699999999975
+     },
+     {
+      "t": 0.6300118423278633,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -6493.9999999999345,
+      "slack80": -1992.599999999976
+     },
+     {
+      "t": 0.6383014718321773,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -18327.099999999933,
+      "slack80": -4023.3399999999765
+     },
+     {
+      "t": 0.6465911013364913,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -5448.799999999932,
+      "slack80": -7198.519999999977
+     },
+     {
+      "t": 0.6548807308408052,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -6467.199999999929,
+      "slack80": -1544.6799999999776
+     },
+     {
+      "t": 0.6631703603451192,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -636.2999999999256,
+      "slack80": -4024.2199999999766
+     },
+     {
+      "t": 0.6714599898494332,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -12433.19999999992,
+      "slack80": -2739.4799999999796
+     },
+     {
+      "t": 0.6797496193537472,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -11077.799999999914,
+      "slack80": -3027.9199999999782
+     },
+     {
+      "t": 0.6880392488580612,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -14238.949999999908,
+      "slack80": -1617.5299999999786
+     },
+     {
+      "t": 0.6963288783623752,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -2197.5499999999065,
+      "slack80": -6746.769999999978
+     },
+     {
+      "t": 0.7046185078666892,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -1883.2999999999035,
+      "slack80": -3928.4199999999787
+     },
+     {
+      "t": 0.7129081373710032,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -5645.999999999903,
+      "slack80": -8914.59999999998
+     },
+     {
+      "t": 0.7211977668753172,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -4783.499999999905,
+      "slack80": -3042.2999999999797
+     },
+     {
+      "t": 0.7294873963796312,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -1137.7999999999001,
+      "slack80": -5147.11999999998
+     },
+     {
+      "t": 0.7377770258839452,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -7721.199999999904,
+      "slack80": -6298.279999999982
+     },
+     {
+      "t": 0.7460666553882592,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -4505.799999999908,
+      "slack80": -1161.1199999999808
+     },
+     {
+      "t": 0.7543562848925731,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -11712.599999999911,
+      "slack80": -3338.63999999998
+     },
+     {
+      "t": 0.7626459143968871,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -9876.499999999913,
+      "slack80": -2906.899999999976
+     },
+     {
+      "t": 0.7709355439012011,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -12610.599999999911,
+      "slack80": -3412.2399999999757
+     },
+     {
+      "t": 0.7792251734055151,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -6761.999999999913,
+      "slack80": -3612.599999999975
+     },
+     {
+      "t": 0.7875148029098291,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -7216.29999999991,
+      "slack80": -6947.419999999973
+     },
+     {
+      "t": 0.7958044324141431,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -6006.3999999999105,
+      "slack80": -4978.359999999973
+     },
+     {
+      "t": 0.8040940619184571,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -7155.499999999917,
+      "slack80": -845.4999999999733
+     },
+     {
+      "t": 0.8123836914227711,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -4106.9499999999225,
+      "slack80": -1426.7299999999734
+     },
+     {
+      "t": 0.8206733209270851,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -15277.749999999924,
+      "slack80": -3985.0499999999734
+     },
+     {
+      "t": 0.8289629504313991,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -11440.049999999932,
+      "slack80": -6755.069999999972
+     },
+     {
+      "t": 0.8372525799357131,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -8237.34999999993,
+      "slack80": -537.6899999999705
+     },
+     {
+      "t": 0.8455422094400271,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -6518.8499999999385,
+      "slack80": -6622.58999999997
+     },
+     {
+      "t": 0.853831838944341,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -25910.64999999994,
+      "slack80": -6906.30999999997
+     },
+     {
+      "t": 0.862121468448655,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -5531.049999999928,
+      "slack80": -6242.86999999997
+     },
+     {
+      "t": 0.870411097952969,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -9371.349999999928,
+      "slack80": -4558.889999999973
+     },
+     {
+      "t": 0.878700727457283,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -13822.649999999925,
+      "slack80": -3533.5099999999725
+     },
+     {
+      "t": 0.886990356961597,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -3990.549999999924,
+      "slack80": -4260.969999999972
+     },
+     {
+      "t": 0.895279986465911,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -1309.4499999999243,
+      "slack80": -8046.629999999971
+     },
+     {
+      "t": 0.903569615970225,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -5261.249999999922,
+      "slack80": -4394.749999999973
+     },
+     {
+      "t": 0.911859245474539,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -14022.049999999921,
+      "slack80": -1166.2699999999725
+     },
+     {
+      "t": 0.920148874978853,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -242.94999999992342,
+      "slack80": -233.1299999999719
+     },
+     {
+      "t": 0.928438504483167,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -21322.09999999992,
+      "slack80": -9950.739999999969
+     },
+     {
+      "t": 0.936728133987481,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -14074.69999999992,
+      "slack80": -4863.179999999965
+     },
+     {
+      "t": 0.945017763491795,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -11410.449999999917,
+      "slack80": -4190.829999999966
+     },
+     {
+      "t": 0.953307392996109,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -13933.349999999913,
+      "slack80": -2882.4899999999675
+     },
+     {
+      "t": 0.9615970225004229,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -815.2499999999136,
+      "slack80": -1192.7499999999682
+     },
+     {
+      "t": 0.9698866520047369,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -12659.099999999915,
+      "slack80": -3221.739999999969
+     },
+     {
+      "t": 0.9781762815090509,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -13706.599999999911,
+      "slack80": -8560.239999999969
+     },
+     {
+      "t": 0.9864659110133649,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -1372.2999999999165,
+      "slack80": -470.21999999996683
+     },
+     {
+      "t": 0.9947555405176789,
+      "lambda50": 0.0,
+      "lambda80": 0.0,
+      "slack50": -4148.399999999921,
+      "slack80": -1595.1599999999685
+     }
+    ],
+    "static_price": [
+     {
+      "t": 0.0,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": 0.0,
+      "slack80": 0.0
+     },
+     {
+      "t": 0.008289629504313991,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -23562.700000000004,
+      "slack80": -10581.78
+     },
+     {
+      "t": 0.016579259008627983,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -13535.50000000003,
+      "slack80": -24290.899999999994
+     },
+     {
+      "t": 0.024868888512941972,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -14374.300000000028,
+      "slack80": -17336.41999999999
+     },
+     {
+      "t": 0.033158518017255965,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -22646.00000000002,
+      "slack80": -6503.99999999999
+     },
+     {
+      "t": 0.04144814752156995,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -2928.7000000000153,
+      "slack80": -17691.77999999999
+     },
+     {
+      "t": 0.049737777025883945,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -8312.200000000019,
+      "slack80": -27801.879999999983
+     },
+     {
+      "t": 0.05802740653019794,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -7417.40000000002,
+      "slack80": -26660.359999999982
+     },
+     {
+      "t": 0.06631703603451193,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -25712.20000000002,
+      "slack80": -7091.87999999998
+     },
+     {
+      "t": 0.07460666553882592,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -16489.10000000002,
+      "slack80": -16569.139999999978
+     },
+     {
+      "t": 0.0828962950431399,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -12044.800000000017,
+      "slack80": -7569.119999999973
+     },
+     {
+      "t": 0.0911859245474539,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -23875.700000000026,
+      "slack80": -19945.979999999974
+     },
+     {
+      "t": 0.09947555405176789,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -8603.60000000002,
+      "slack80": -11485.439999999971
+     },
+     {
+      "t": 0.10776518355608188,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -1705.800000000023,
+      "slack80": -8491.319999999965
+     },
+     {
+      "t": 0.11605481306039588,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -12905.80000000002,
+      "slack80": -20029.319999999963
+     },
+     {
+      "t": 0.12434444256470986,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -25110.60000000002,
+      "slack80": -29198.439999999966
+     },
+     {
+      "t": 0.13263407206902386,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -7593.100000000028,
+      "slack80": -42320.73999999998
+     },
+     {
+      "t": 0.14092370157333783,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -27995.100000000028,
+      "slack80": -33509.139999999985
+     },
+     {
+      "t": 0.14921333107765183,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -23301.10000000004,
+      "slack80": -43393.14000000003
+     },
+     {
+      "t": 0.15750296058196583,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -10490.100000000035,
+      "slack80": -39400.140000000014
+     },
+     {
+      "t": 0.1657925900862798,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -7996.700000000037,
+      "slack80": -11068.180000000022
+     },
+     {
+      "t": 0.1740822195905938,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -16029.80000000004,
+      "slack80": -10905.320000000022
+     },
+     {
+      "t": 0.1823718490949078,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -7102.400000000031,
+      "slack80": -10697.360000000017
+     },
+     {
+      "t": 0.19066147859922178,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -12932.20000000004,
+      "slack80": -24981.880000000005
+     },
+     {
+      "t": 0.19895110810353578,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -13754.400000000041,
+      "slack80": -8476.560000000003
+     },
+     {
+      "t": 0.20724073760784978,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -10178.00000000005,
+      "slack80": -13090.800000000005
+     },
+     {
+      "t": 0.21553036711216375,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -12894.500000000056,
+      "slack80": -6958.300000000001
+     },
+     {
+      "t": 0.22381999661647775,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -12912.600000000071,
+      "slack80": -19925.240000000005
+     },
+     {
+      "t": 0.23210962612079175,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -8618.800000000072,
+      "slack80": -8657.519999999999
+     },
+     {
+      "t": 0.24039925562510572,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -5844.000000000076,
+      "slack80": -17555.999999999996
+     },
+     {
+      "t": 0.24868888512941972,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -49910.50000000008,
+      "slack80": -14381.499999999996
+     },
+     {
+      "t": 0.2569785146337337,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -10483.70000000008,
+      "slack80": -23291.18
+     },
+     {
+      "t": 0.2652681441380477,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -5810.400000000074,
+      "slack80": -13434.160000000002
+     },
+     {
+      "t": 0.2735577736423617,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -19045.800000000072,
+      "slack80": -25707.319999999996
+     },
+     {
+      "t": 0.28184740314667567,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -21400.00000000008,
+      "slack80": -32696.399999999998
+     },
+     {
+      "t": 0.29013703265098967,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -30964.200000000084,
+      "slack80": -7068.679999999993
+     },
+     {
+      "t": 0.29842666215530367,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -10645.600000000082,
+      "slack80": -7818.239999999987
+     },
+     {
+      "t": 0.30671629165961767,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -9489.100000000082,
+      "slack80": -15694.739999999983
+     },
+     {
+      "t": 0.31500592116393167,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -18036.700000000077,
+      "slack80": -20203.779999999984
+     },
+     {
+      "t": 0.32329555066824567,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -86797.40000000007,
+      "slack80": -2519.9599999999737
+     },
+     {
+      "t": 0.3315851801725596,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -18237.700000000084,
+      "slack80": -14477.579999999973
+     },
+     {
+      "t": 0.3398748096768736,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -11858.000000000078,
+      "slack80": -26174.399999999976
+     },
+     {
+      "t": 0.3481644391811876,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -8877.900000000072,
+      "slack80": -24136.659999999978
+     },
+     {
+      "t": 0.3564540686855016,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -19516.100000000086,
+      "slack80": -16896.539999999975
+     },
+     {
+      "t": 0.3647436981898156,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -18901.300000000087,
+      "slack80": -15693.019999999975
+     },
+     {
+      "t": 0.3730333276941296,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -12586.500000000091,
+      "slack80": -10560.699999999972
+     },
+     {
+      "t": 0.38132295719844356,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -13761.400000000085,
+      "slack80": -15060.75999999997
+     },
+     {
+      "t": 0.38961258670275756,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -8046.100000000088,
+      "slack80": -14010.539999999966
+     },
+     {
+      "t": 0.39790221620707156,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -393.3000000000793,
+      "slack80": -6022.219999999965
+     },
+     {
+      "t": 0.40619184571138556,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -32137.600000000086,
+      "slack80": -5928.639999999965
+     },
+     {
+      "t": 0.41448147521569956,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -15367.900000000081,
+      "slack80": -16011.859999999962
+     },
+     {
+      "t": 0.42277110472001356,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -49093.60000000011,
+      "slack80": -6561.039999999959
+     },
+     {
+      "t": 0.4310607342243275,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -12620.600000000126,
+      "slack80": -9413.639999999958
+     },
+     {
+      "t": 0.4393503637286415,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -5870.900000000118,
+      "slack80": -3380.0599999999595
+     },
+     {
+      "t": 0.4476399932329555,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -29847.00000000011,
+      "slack80": -1715.3999999999571
+     },
+     {
+      "t": 0.4559296227372695,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -9527.650000000107,
+      "slack80": -5752.909999999957
+     },
+     {
+      "t": 0.4642192522415835,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -2997.850000000106,
+      "slack80": -14343.989999999952
+     },
+     {
+      "t": 0.4725088817458975,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -12532.150000000105,
+      "slack80": -11245.609999999955
+     },
+     {
+      "t": 0.48079851125021145,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -32845.15000000011,
+      "slack80": -8389.409999999953
+     },
+     {
+      "t": 0.48908814075452545,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -485.0500000001266,
+      "slack80": -19889.66999999995
+     },
+     {
+      "t": 0.49737777025883945,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -34202.950000000135,
+      "slack80": -9952.329999999954
+     },
+     {
+      "t": 0.5056673997631534,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -24017.450000000135,
+      "slack80": -20028.629999999957
+     },
+     {
+      "t": 0.5139570292674674,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -31866.050000000134,
+      "slack80": -8113.069999999958
+     },
+     {
+      "t": 0.5222466587717814,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -13783.350000000139,
+      "slack80": -9932.889999999956
+     },
+     {
+      "t": 0.5305362882760954,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -18803.35000000013,
+      "slack80": -8891.689999999951
+     },
+     {
+      "t": 0.5388259177804094,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -52891.85000000014,
+      "slack80": -19613.18999999995
+     },
+     {
+      "t": 0.5471155472847234,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -18138.85000000014,
+      "slack80": -28975.78999999995
+     },
+     {
+      "t": 0.5554051767890373,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -7493.450000000148,
+      "slack80": -29059.429999999946
+     },
+     {
+      "t": 0.5636948062933513,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -11751.45000000015,
+      "slack80": -39757.42999999995
+     },
+     {
+      "t": 0.5719844357976653,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -19961.750000000153,
+      "slack80": -39257.849999999955
+     },
+     {
+      "t": 0.5802740653019793,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -14564.750000000153,
+      "slack80": -49708.84999999998
+     },
+     {
+      "t": 0.5885636948062933,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -3103.250000000152,
+      "slack80": -5299.949999999968
+     },
+     {
+      "t": 0.5968533243106073,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -9794.050000000156,
+      "slack80": -11039.46999999997
+     },
+     {
+      "t": 0.6051429538149213,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -1311.5500000001582,
+      "slack80": -20471.96999999997
+     },
+     {
+      "t": 0.6134325833192353,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -20107.150000000154,
+      "slack80": -33947.00999999997
+     },
+     {
+      "t": 0.6217222128235493,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -57321.45000000014,
+      "slack80": -16407.82999999997
+     },
+     {
+      "t": 0.6300118423278633,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -13042.95000000015,
+      "slack80": -11691.929999999964
+     },
+     {
+      "t": 0.6383014718321773,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -38693.05000000015,
+      "slack80": -13042.469999999965
+     },
+     {
+      "t": 0.6465911013364913,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -6147.350000000146,
+      "slack80": -23694.48999999997
+     },
+     {
+      "t": 0.6548807308408052,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -5796.450000000142,
+      "slack80": -26546.829999999965
+     },
+     {
+      "t": 0.6631703603451192,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -3020.950000000138,
+      "slack80": -10479.129999999966
+     },
+     {
+      "t": 0.6714599898494332,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -71857.25000000015,
+      "slack80": -7498.749999999964
+     },
+     {
+      "t": 0.6797496193537472,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -31113.75000000016,
+      "slack80": -10728.249999999964
+     },
+     {
+      "t": 0.6880392488580612,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -13379.150000000162,
+      "slack80": -2052.609999999963
+     },
+     {
+      "t": 0.6963288783623752,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -1824.6500000001633,
+      "slack80": -15431.50999999996
+     },
+     {
+      "t": 0.7046185078666892,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -7159.950000000174,
+      "slack80": -6588.129999999956
+     },
+     {
+      "t": 0.7129081373710032,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -11371.650000000176,
+      "slack80": -9996.909999999956
+     },
+     {
+      "t": 0.7211977668753172,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -11209.450000000177,
+      "slack80": -7061.429999999953
+     },
+     {
+      "t": 0.7294873963796312,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -5029.450000000171,
+      "slack80": -10461.82999999995
+     },
+     {
+      "t": 0.7377770258839452,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -21697.650000000172,
+      "slack80": -21422.909999999945
+     },
+     {
+      "t": 0.7460666553882592,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -29643.050000000178,
+      "slack80": -14987.269999999944
+     },
+     {
+      "t": 0.7543562848925731,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -33949.85000000017,
+      "slack80": -7069.189999999942
+     },
+     {
+      "t": 0.7626459143968871,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -26059.45000000018,
+      "slack80": -18960.229999999938
+     },
+     {
+      "t": 0.7709355439012011,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -10887.750000000176,
+      "slack80": -3879.0499999999374
+     },
+     {
+      "t": 0.7792251734055151,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -12186.45000000018,
+      "slack80": -10712.029999999933
+     },
+     {
+      "t": 0.7875148029098291,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -6807.750000000189,
+      "slack80": -7781.449999999935
+     },
+     {
+      "t": 0.7958044324141431,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -25686.85000000018,
+      "slack80": -17256.589999999935
+     },
+     {
+      "t": 0.8040940619184571,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -13739.7500000002,
+      "slack80": -15387.449999999935
+     },
+     {
+      "t": 0.8123836914227711,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -7511.550000000203,
+      "slack80": -19913.16999999993
+     },
+     {
+      "t": 0.8206733209270851,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -28478.250000000215,
+      "slack80": -29052.949999999924
+     },
+     {
+      "t": 0.8289629504313991,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -5203.050000000216,
+      "slack80": -16234.469999999925
+     },
+     {
+      "t": 0.8372525799357131,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -1334.9500000002408,
+      "slack80": -14167.529999999932
+     },
+     {
+      "t": 0.8455422094400271,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -1193.7500000002497,
+      "slack80": -26735.049999999923
+     },
+     {
+      "t": 0.853831838944341,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -51776.55000000025,
+      "slack80": -36974.169999999925
+     },
+     {
+      "t": 0.862121468448655,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -33922.450000000244,
+      "slack80": -21665.229999999923
+     },
+     {
+      "t": 0.870411097952969,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -19440.25000000024,
+      "slack80": -14935.749999999924
+     },
+     {
+      "t": 0.878700727457283,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -8072.75000000025,
+      "slack80": -25678.449999999924
+     },
+     {
+      "t": 0.886990356961597,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -11556.150000000245,
+      "slack80": -22095.60999999993
+     },
+     {
+      "t": 0.895279986465911,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -25474.05000000025,
+      "slack80": -21455.46999999993
+     },
+     {
+      "t": 0.903569615970225,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -7174.050000000251,
+      "slack80": -31142.269999999924
+     },
+     {
+      "t": 0.911859245474539,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -5571.150000000265,
+      "slack80": -31640.60999999991
+     },
+     {
+      "t": 0.920148874978853,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -40033.050000000265,
+      "slack80": -8501.269999999904
+     },
+     {
+      "t": 0.928438504483167,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -32572.450000000266,
+      "slack80": -18961.229999999905
+     },
+     {
+      "t": 0.936728133987481,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -32180.750000000266,
+      "slack80": -10065.249999999905
+     },
+     {
+      "t": 0.945017763491795,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -51617.55000000026,
+      "slack80": -19469.56999999991
+     },
+     {
+      "t": 0.953307392996109,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -19504.950000000266,
+      "slack80": -9061.529999999908
+     },
+     {
+      "t": 0.9615970225004229,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -9135.950000000264,
+      "slack80": -1429.3299999999017
+     },
+     {
+      "t": 0.9698866520047369,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -22612.750000000262,
+      "slack80": -13284.4499999999
+     },
+     {
+      "t": 0.9781762815090509,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -16209.850000000264,
+      "slack80": -5543.189999999899
+     },
+     {
+      "t": 0.9864659110133649,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -1545.6500000002643,
+      "slack80": -8298.1099999999
+     },
+     {
+      "t": 0.9947555405176789,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": -20000.550000000276,
+      "slack80": -22063.7699999999
+     }
+    ],
+    "adaptive_price": [
+     {
+      "t": 0.0,
+      "lambda50": 0.1084951029268191,
+      "lambda80": 0.018376513782430798,
+      "slack50": 0.0,
+      "slack80": 0.0
+     },
+     {
+      "t": 0.008289629504313991,
+      "lambda50": 0.13025912149038912,
+      "lambda80": 0.01667541361220778,
+      "slack50": -49322.8,
+      "slack80": -10278.720000000001
+     },
+     {
+      "t": 0.016579259008627983,
+      "lambda50": 0.12587470729456507,
+      "lambda80": 0.014918360997224035,
+      "slack50": -82269.9,
+      "slack80": -23482.26
+     },
+     {
+      "t": 0.024868888512941972,
+      "lambda50": 0.12894676878206657,
+      "lambda80": 0.013700600204386357,
+      "slack50": -59184.6,
+      "slack80": -32633.239999999994
+     },
+     {
+      "t": 0.033158518017255965,
+      "lambda50": 0.12940245530776268,
+      "lambda80": 0.012284798151279175,
+      "slack50": -55760.3,
+      "slack80": -43272.420000000006
+     },
+     {
+      "t": 0.04144814752156995,
+      "lambda50": 0.133109041951303,
+      "lambda80": 0.010783253627525006,
+      "slack50": -27906.800000000003,
+      "slack80": -54555.92
+     },
+     {
+      "t": 0.049737777025883945,
+      "lambda50": 0.13564215228701607,
+      "lambda80": 0.009399628954294964,
+      "slack50": -8871.499999999998,
+      "slack80": -64953.3
+     },
+     {
+      "t": 0.05802740653019794,
+      "lambda50": 0.13219114825634606,
+      "lambda80": 0.00785691654700567,
+      "slack50": -34804.4,
+      "slack80": -76546.16000000003
+     },
+     {
+      "t": 0.06631703603451193,
+      "lambda50": 0.13586039423490076,
+      "lambda80": 0.006476783744941789,
+      "slack50": -19923.700000000015,
+      "slack80": -86767.98000000007
+     },
+     {
+      "t": 0.07460666553882592,
+      "lambda50": 0.13306476811224127,
+      "lambda80": 0.005262932676755849,
+      "slack50": -40931.700000000026,
+      "slack80": -95889.5800000001
+     },
+     {
+      "t": 0.0828962950431399,
+      "lambda50": 0.13522778534962376,
+      "lambda80": 0.009257436340786584,
+      "slack50": -61688.20000000006,
+      "slack80": -65437.08000000012
+     },
+     {
+      "t": 0.0911859245474539,
+      "lambda50": 0.12536400782907933,
+      "lambda80": 0.007707915849318152,
+      "slack50": -135810.50000000006,
+      "slack80": -77081.1000000001
+     },
+     {
+      "t": 0.09947555405176789,
+      "lambda50": 0.12753749801847306,
+      "lambda80": 0.010347586808316619,
+      "slack50": -119477.60000000006,
+      "slack80": -57245.04000000011
+     },
+     {
+      "t": 0.10776518355608188,
+      "lambda50": 0.13187641409113746,
+      "lambda80": 0.00847013117527976,
+      "slack50": -86872.40000000007,
+      "slack80": -71353.36000000015
+     },
+     {
+      "t": 0.11605481306039588,
+      "lambda50": 0.13026291410960567,
+      "lambda80": 0.01146069526416926,
+      "slack50": -98997.20000000007,
+      "slack80": -48880.480000000156
+     },
+     {
+      "t": 0.12434444256470986,
+      "lambda50": 0.12750831481166142,
+      "lambda80": 0.010253819953854122,
+      "slack50": -119696.90000000007,
+      "slack80": -57949.66000000018
+     },
+     {
+      "t": 0.13263407206902386,
+      "lambda50": 0.13136059126285063,
+      "lambda80": 0.011816541421682404,
+      "slack50": -90748.6000000001,
+      "slack80": -46206.44000000018
+     },
+     {
+      "t": 0.14092370157333783,
+      "lambda50": 0.13080109343011498,
+      "lambda80": 0.010458256767791519,
+      "slack50": -94953.00000000007,
+      "slack80": -56413.40000000018
+     },
+     {
+      "t": 0.14921333107765183,
+      "lambda50": 0.1288718745331219,
+      "lambda80": 0.009172995337365411,
+      "slack50": -109450.30000000003,
+      "slack80": -66071.62000000021
+     },
+     {
+      "t": 0.15750296058196583,
+      "lambda50": 0.13470916795980908,
+      "lambda80": 0.00773947310268486,
+      "slack50": -65585.4000000001,
+      "slack80": -76843.96000000024
+     },
+     {
+      "t": 0.1657925900862798,
+      "lambda50": 0.13101595528929466,
+      "lambda80": 0.006291863616417067,
+      "slack50": -93338.4000000001,
+      "slack80": -87722.1600000003
+     },
+     {
+      "t": 0.1740822195905938,
+      "lambda50": 0.12920018228289398,
+      "lambda80": 0.011911444731166218,
+      "slack50": -106983.20000000016,
+      "slack80": -45493.28000000033
+     },
+     {
+      "t": 0.1823718490949078,
+      "lambda50": 0.13505682472130212,
+      "lambda80": 0.014731985035217702,
+      "slack50": -62972.900000000154,
+      "slack80": -24298.060000000332
+     },
+     {
+      "t": 0.19066147859922178,
+      "lambda50": 0.12733203120900108,
+      "lambda80": 0.012912834601599255,
+      "slack50": -121021.60000000012,
+      "slack80": -37968.240000000325
+     },
+     {
+      "t": 0.19895110810353578,
+      "lambda50": 0.122917076447909,
+      "lambda80": 0.011668850175682213,
+      "slack50": -154198.20000000007,
+      "slack80": -47316.280000000326
+     },
+     {
+      "t": 0.20724073760784978,
+      "lambda50": 0.13337886352052936,
+      "lambda80": 0.031283869554790615,
+      "slack50": -211582.10000000003,
+      "slack80": -58317.34000000033
+     },
+     {
+      "t": 0.21553036711216375,
+      "lambda50": 0.12741984697815315,
+      "lambda80": 0.02975342926483908,
+      "slack50": -256361.69999999998,
+      "slack80": -69817.98000000033
+     },
+     {
+      "t": 0.22381999661647775,
+      "lambda50": 0.12821511265178342,
+      "lambda80": 0.028018477639309435,
+      "slack50": -250385.59999999998,
+      "slack80": -82855.44000000034
+     },
+     {
+      "t": 0.23210962612079175,
+      "lambda50": 0.12354371029449103,
+      "lambda80": 0.026545506841805143,
+      "slack50": -285489.2999999998,
+      "slack80": -93924.22000000036
+     },
+     {
+      "t": 0.24039925562510572,
+      "lambda50": 0.13400288910968533,
+      "lambda80": 0.024923263874922073,
+      "slack50": -206892.79999999973,
+      "slack80": -106114.7200000004
+     },
+     {
+      "t": 0.24868888512941972,
+      "lambda50": 0.12106489429703231,
+      "lambda80": 0.02316666637424429,
+      "slack50": -304116.59999999974,
+      "slack80": -119314.84000000039
+     },
+     {
+      "t": 0.2569785146337337,
+      "lambda50": 0.13565949187592444,
+      "lambda80": 0.021871041112780834,
+      "slack50": -194444.0999999998,
+      "slack80": -129050.94000000038
+     },
+     {
+      "t": 0.2652681441380477,
+      "lambda50": 0.13182518046312827,
+      "lambda80": 0.020618143366333733,
+      "slack50": -223257.39999999982,
+      "slack80": -138465.96000000043
+     },
+     {
+      "t": 0.2735577736423617,
+      "lambda50": 0.12974626622029653,
+      "lambda80": 0.018988637200965566,
+      "slack50": -238879.59999999977,
+      "slack80": -150711.04000000044
+     },
+     {
+      "t": 0.28184740314667567,
+      "lambda50": 0.13119189289862312,
+      "lambda80": 0.018037876800954623,
+      "slack50": -228016.29999999973,
+      "slack80": -157855.62000000046
+     },
+     {
+      "t": 0.29013703265098967,
+      "lambda50": 0.1274616456341475,
+      "lambda80": 0.016516701147839513,
+      "slack50": -256047.59999999977,
+      "slack80": -169286.6400000005
+     },
+     {
+      "t": 0.29842666215530367,
+      "lambda50": 0.12514353023197256,
+      "lambda80": 0.015304981930876203,
+      "slack50": -273467.2999999997,
+      "slack80": -178392.22000000053
+     },
+     {
+      "t": 0.30671629165961767,
+      "lambda50": 0.1332716854322207,
+      "lambda80": 0.014163006985185064,
+      "slack50": -212387.49999999962,
+      "slack80": -186973.70000000056
+     },
+     {
+      "t": 0.31500592116393167,
+      "lambda50": 0.1335510750478206,
+      "lambda80": 0.012324677875024455,
+      "slack50": -210287.99999999956,
+      "slack80": -200788.0000000005
+     },
+     {
+      "t": 0.32329555066824567,
+      "lambda50": 0.12396598184877615,
+      "lambda80": 0.01559222027213848,
+      "slack50": -282316.0999999996,
+      "slack80": -176233.74000000051
+     },
+     {
+      "t": 0.3315851801725596,
+      "lambda50": 0.12965811776524827,
+      "lambda80": 0.014041337099239356,
+      "slack50": -239541.99999999962,
+      "slack80": -187888.00000000052
+     },
+     {
+      "t": 0.3398748096768736,
+      "lambda50": 0.12902734530611823,
+      "lambda80": 0.012502199069218458,
+      "slack50": -244281.99999999965,
+      "slack80": -199454.00000000055
+     },
+     {
+      "t": 0.3481644391811876,
+      "lambda50": 0.12748312383560387,
+      "lambda80": 0.011198778311836043,
+      "slack50": -255886.1999999997,
+      "slack80": -209248.6800000006
+     },
+     {
+      "t": 0.3564540686855016,
+      "lambda50": 0.12622581068194288,
+      "lambda80": 0.009631976784177182,
+      "slack50": -265334.3999999999,
+      "slack80": -221022.56000000064
+     },
+     {
+      "t": 0.3647436981898156,
+      "lambda50": 0.13180583145140712,
+      "lambda80": 0.008529780425718787,
+      "slack50": -223402.79999999984,
+      "slack80": -229305.1200000007
+     },
+     {
+      "t": 0.3730333276941296,
+      "lambda50": 0.13776703041326224,
+      "lambda80": 0.007395933661842775,
+      "slack50": -178606.7999999998,
+      "slack80": -237825.5200000007
+     },
+     {
+      "t": 0.38132295719844356,
+      "lambda50": 0.1282046396997722,
+      "lambda80": 0.006142306667911267,
+      "slack50": -250464.29999999976,
+      "slack80": -247246.0200000007
+     },
+     {
+      "t": 0.38961258670275756,
+      "lambda50": 0.13233257968452417,
+      "lambda80": 0.008770860595003453,
+      "slack50": -219444.4999999998,
+      "slack80": -227493.50000000076
+     },
+     {
+      "t": 0.39790221620707156,
+      "lambda50": 0.1336455179200241,
+      "lambda80": 0.007488327188925899,
+      "slack50": -209578.29999999978,
+      "slack80": -237131.2200000007
+     },
+     {
+      "t": 0.40619184571138556,
+      "lambda50": 0.12911530745706437,
+      "lambda80": 0.005992653905867261,
+      "slack50": -243620.99999999974,
+      "slack80": -248370.60000000068
+     },
+     {
+      "t": 0.41448147521569956,
+      "lambda50": 0.14830395126867252,
+      "lambda80": 0.04216355003530256,
+      "slack50": -179720.49999999974,
+      "slack80": -70080.30000000064
+     },
+     {
+      "t": 0.42277110472001356,
+      "lambda50": 0.1264166260045477,
+      "lambda80": 0.04054470578753471,
+      "slack50": -344194.89999999985,
+      "slack80": -82245.26000000065
+     },
+     {
+      "t": 0.4310607342243275,
+      "lambda50": 0.1289027877065938,
+      "lambda80": 0.03926249442140465,
+      "slack50": -325512.39999999985,
+      "slack80": -91880.56000000067
+     },
+     {
+      "t": 0.4393503637286415,
+      "lambda50": 0.1290377117986427,
+      "lambda80": 0.03778551010124902,
+      "slack50": -324498.4999999998,
+      "slack80": -102979.50000000067
+     },
+     {
+      "t": 0.4476399932329555,
+      "lambda50": 0.1238694364017088,
+      "lambda80": 0.035901110648187386,
+      "slack50": -363335.9999999997,
+      "slack80": -117140.0000000007
+     },
+     {
+      "t": 0.4559296227372695,
+      "lambda50": 0.13401208454785524,
+      "lambda80": 0.03470741502233476,
+      "slack50": -287118.0999999998,
+      "slack80": -126110.1400000007
+     },
+     {
+      "t": 0.4642192522415835,
+      "lambda50": 0.13647954930253686,
+      "lambda80": 0.033545356494463906,
+      "slack50": -268576.09999999986,
+      "slack80": -134842.5400000007
+     },
+     {
+      "t": 0.4725088817458975,
+      "lambda50": 0.1271919571392796,
+      "lambda80": 0.032375273582777524,
+      "slack50": -338368.6,
+      "slack80": -143635.2400000007
+     },
+     {
+      "t": 0.48079851125021145,
+      "lambda50": 0.12222836341310278,
+      "lambda80": 0.030725689158203978,
+      "slack50": -375668.00000000006,
+      "slack80": -156031.20000000065
+     },
+     {
+      "t": 0.48908814075452545,
+      "lambda50": 0.12997941249632922,
+      "lambda80": 0.029154772971381353,
+      "slack50": -317422.00000000006,
+      "slack80": -167836.0000000007
+     },
+     {
+      "t": 0.49737777025883945,
+      "lambda50": 0.12444160291337049,
+      "lambda80": 0.027295756121453567,
+      "slack50": -359036.4,
+      "slack80": -181805.7600000008
+     },
+     {
+      "t": 0.5056673997631534,
+      "lambda50": 0.13583062550091193,
+      "lambda80": 0.02583681668430596,
+      "slack50": -273452.50000000006,
+      "slack80": -192769.10000000082
+     },
+     {
+      "t": 0.5139570292674674,
+      "lambda50": 0.12608777264990578,
+      "lambda80": 0.02401164330522333,
+      "slack50": -346666.1000000001,
+      "slack80": -206484.54000000082
+     },
+     {
+      "t": 0.5222466587717814,
+      "lambda50": 0.12926238123804124,
+      "lambda80": 0.02273576095558193,
+      "slack50": -322810.2000000001,
+      "slack80": -216072.28000000087
+     },
+     {
+      "t": 0.5305362882760954,
+      "lambda50": 0.12792471778673828,
+      "lambda80": 0.021316709226640994,
+      "slack50": -332862.2000000002,
+      "slack80": -226735.88000000094
+     },
+     {
+      "t": 0.5388259177804094,
+      "lambda50": 0.12698631733314164,
+      "lambda80": 0.019847624200403913,
+      "slack50": -339913.9000000002,
+      "slack80": -237775.46000000095
+     },
+     {
+      "t": 0.5471155472847234,
+      "lambda50": 0.13508996023656034,
+      "lambda80": 0.018560773862137715,
+      "slack50": -279018.3000000003,
+      "slack80": -247445.62000000096
+     },
+     {
+      "t": 0.5554051767890373,
+      "lambda50": 0.13715224018458383,
+      "lambda80": 0.017104844566978618,
+      "slack50": -263521.10000000027,
+      "slack80": -258386.340000001
+     },
+     {
+      "t": 0.5636948062933513,
+      "lambda50": 0.1272951696117061,
+      "lambda80": 0.015790514373689155,
+      "slack50": -337593.0000000003,
+      "slack80": -268263.00000000105
+     },
+     {
+      "t": 0.5719844357976653,
+      "lambda50": 0.13320112940736184,
+      "lambda80": 0.0136720850308544,
+      "slack50": -293212.1000000004,
+      "slack80": -284182.140000001
+     },
+     {
+      "t": 0.5802740653019793,
+      "lambda50": 0.1374183755940807,
+      "lambda80": 0.012240159688475446,
+      "slack50": -261521.2000000004,
+      "slack80": -294942.48000000103
+     },
+     {
+      "t": 0.5885636948062933,
+      "lambda50": 0.13423063256676465,
+      "lambda80": 0.011199193503834545,
+      "slack50": -285475.80000000045,
+      "slack80": -302764.92000000103
+     },
+     {
+      "t": 0.5968533243106073,
+      "lambda50": 0.1338298125990642,
+      "lambda80": 0.009764279311364435,
+      "slack50": -288487.8000000004,
+      "slack80": -313547.7200000011
+     },
+     {
+      "t": 0.6051429538149213,
+      "lambda50": 0.13530315866625936,
+      "lambda80": 0.008505001980172447,
+      "slack50": -277416.20000000036,
+      "slack80": -323010.6800000008
+     },
+     {
+      "t": 0.6134325833192353,
+      "lambda50": 0.13624488597881754,
+      "lambda80": 0.0066713145036351364,
+      "slack50": -270339.50000000047,
+      "slack80": -336790.1000000007
+     },
+     {
+      "t": 0.6217222128235493,
+      "lambda50": 0.12589191380911524,
+      "lambda80": 0.012994560888107897,
+      "slack50": -348137.9000000004,
+      "slack80": -289273.4600000008
+     },
+     {
+      "t": 0.6300118423278633,
+      "lambda50": 0.1295909817514022,
+      "lambda80": 0.011332435535992474,
+      "slack50": -320340.9000000004,
+      "slack80": -301763.6600000008
+     },
+     {
+      "t": 0.6383014718321773,
+      "lambda50": 0.12923596597788597,
+      "lambda80": 0.01824951826065946,
+      "slack50": -323008.7000000003,
+      "slack80": -249784.58000000074
+     },
+     {
+      "t": 0.6465911013364913,
+      "lambda50": 0.13407800958503982,
+      "lambda80": 0.016825995233274067,
+      "slack50": -286622.7000000003,
+      "slack80": -260481.78000000078
+     },
+     {
+      "t": 0.6548807308408052,
+      "lambda50": 0.13454842744221815,
+      "lambda80": 0.0156429908013806,
+      "slack50": -283087.70000000036,
+      "slack80": -269371.58000000083
+     },
+     {
+      "t": 0.6631703603451192,
+      "lambda50": 0.1312834480572482,
+      "lambda80": 0.01390650349775423,
+      "slack50": -307622.7000000003,
+      "slack80": -282420.5800000007
+     },
+     {
+      "t": 0.6714599898494332,
+      "lambda50": 0.12586013565231371,
+      "lambda80": 0.027066759103917648,
+      "slack50": -348376.70000000024,
+      "slack80": -183526.5800000007
+     },
+     {
+      "t": 0.6797496193537472,
+      "lambda50": 0.13215845188647143,
+      "lambda80": 0.025655774342586948,
+      "slack50": -301047.4000000003,
+      "slack80": -194129.56000000075
+     },
+     {
+      "t": 0.6880392488580612,
+      "lambda50": 0.12823073558146775,
+      "lambda80": 0.02387597399676698,
+      "slack50": -330562.60000000027,
+      "slack80": -207504.0400000008
+     },
+     {
+      "t": 0.6963288783623752,
+      "lambda50": 0.13021084211313838,
+      "lambda80": 0.02209037959337939,
+      "slack50": -315682.90000000026,
+      "slack80": -220922.06000000087
+     },
+     {
+      "t": 0.7046185078666892,
+      "lambda50": 0.12741210205049086,
+      "lambda80": 0.020732494162563904,
+      "slack50": -336714.30000000034,
+      "slack80": -231126.02000000098
+     },
+     {
+      "t": 0.7129081373710032,
+      "lambda50": 0.12464026962312522,
+      "lambda80": 0.019086460161874243,
+      "slack50": -357543.5000000004,
+      "slack80": -243495.300000001
+     },
+     {
+      "t": 0.7211977668753172,
+      "lambda50": 0.13136381166232602,
+      "lambda80": 0.01755304166778023,
+      "slack50": -307018.80000000045,
+      "slack80": -255018.320000001
+     },
+     {
+      "t": 0.7294873963796312,
+      "lambda50": 0.13569475658091837,
+      "lambda80": 0.01619427528471169,
+      "slack50": -274473.50000000035,
+      "slack80": -265228.9000000011
+     },
+     {
+      "t": 0.7377770258839452,
+      "lambda50": 0.13115194397621185,
+      "lambda80": 0.0147629860377662,
+      "slack50": -308610.90000000043,
+      "slack80": -275984.4600000012
+     },
+     {
+      "t": 0.7460666553882592,
+      "lambda50": 0.12945507290910097,
+      "lambda80": 0.013364664632387146,
+      "slack50": -321362.2000000005,
+      "slack80": -286492.28000000096
+     },
+     {
+      "t": 0.7543562848925731,
+      "lambda50": 0.1288204146787036,
+      "lambda80": 0.012030663387429176,
+      "slack50": -326131.40000000055,
+      "slack80": -296516.76000000094
+     },
+     {
+      "t": 0.7626459143968871,
+      "lambda50": 0.13040771231905332,
+      "lambda80": 0.010441949835905254,
+      "slack50": -314203.5000000006,
+      "slack80": -308455.3000000009
+     },
+     {
+      "t": 0.7709355439012011,
+      "lambda50": 0.13524229045469707,
+      "lambda80": 0.008973375815204689,
+      "slack50": -277873.6000000007,
+      "slack80": -319491.04000000085
+     },
+     {
+      "t": 0.7792251734055151,
+      "lambda50": 0.13311645419307008,
+      "lambda80": 0.008087058004024615,
+      "slack50": -293848.4000000006,
+      "slack80": -326151.3600000009
+     },
+     {
+      "t": 0.7875148029098291,
+      "lambda50": 0.12766325328722414,
+      "lambda80": 0.01651651484373776,
+      "slack50": -334827.0000000006,
+      "slack80": -262807.40000000095
+     },
+     {
+      "t": 0.7958044324141431,
+      "lambda50": 0.12760774797230792,
+      "lambda80": 0.015226712916200782,
+      "slack50": -335244.1000000005,
+      "slack80": -272499.7400000009
+     },
+     {
+      "t": 0.8040940619184571,
+      "lambda50": 0.12786716312670213,
+      "lambda80": 0.013574828966712926,
+      "slack50": -333294.7000000005,
+      "slack80": -284912.9800000009
+     },
+     {
+      "t": 0.8123836914227711,
+      "lambda50": 0.12929502437817356,
+      "lambda80": 0.012251713204277497,
+      "slack50": -322564.9000000006,
+      "slack80": -294855.6600000008
+     },
+     {
+      "t": 0.8206733209270851,
+      "lambda50": 0.13513656287689582,
+      "lambda80": 0.01093389380130903,
+      "slack50": -278668.1000000007,
+      "slack80": -304758.5400000008
+     },
+     {
+      "t": 0.8289629504313991,
+      "lambda50": 0.1327580849457207,
+      "lambda80": 0.009589387666493731,
+      "slack50": -296541.40000000055,
+      "slack80": -314861.96000000084
+     },
+     {
+      "t": 0.8372525799357131,
+      "lambda50": 0.13428451437450806,
+      "lambda80": 0.007728675449239093,
+      "slack50": -285070.90000000055,
+      "slack80": -328844.46000000084
+     },
+     {
+      "t": 0.8455422094400271,
+      "lambda50": 0.13366760826353016,
+      "lambda80": 0.0060637395666728626,
+      "slack50": -289706.70000000054,
+      "slack80": -341355.7800000007
+     },
+     {
+      "t": 0.853831838944341,
+      "lambda50": 0.13010124207150578,
+      "lambda80": 0.004663941035914836,
+      "slack50": -316506.50000000064,
+      "slack80": -351874.70000000065
+     },
+     {
+      "t": 0.862121468448655,
+      "lambda50": 0.12643239531602654,
+      "lambda80": 0.01439158881072267,
+      "slack50": -344076.4000000007,
+      "slack80": -278775.36000000074
+     },
+     {
+      "t": 0.870411097952969,
+      "lambda50": 0.13049111001950442,
+      "lambda80": 0.013345762750510585,
+      "slack50": -313576.80000000075,
+      "slack80": -286634.3200000007
+     },
+     {
+      "t": 0.878700727457283,
+      "lambda50": 0.13301529106576435,
+      "lambda80": 0.011904285330680922,
+      "slack50": -294608.60000000085,
+      "slack80": -297466.4400000006
+     },
+     {
+      "t": 0.886990356961597,
+      "lambda50": 0.13237664060461293,
+      "lambda80": 0.010706392539562258,
+      "slack50": -299407.80000000104,
+      "slack80": -306468.1200000006
+     },
+     {
+      "t": 0.895279986465911,
+      "lambda50": 0.13141563081751298,
+      "lambda80": 0.00939712183338167,
+      "slack50": -306629.40000000113,
+      "slack80": -316306.7600000007
+     },
+     {
+      "t": 0.903569615970225,
+      "lambda50": 0.13427845949119788,
+      "lambda80": 0.008103026927040567,
+      "slack50": -285116.40000000113,
+      "slack80": -326031.3600000008
+     },
+     {
+      "t": 0.911859245474539,
+      "lambda50": 0.13415446080397905,
+      "lambda80": 0.01027499740726064,
+      "slack50": -286048.2000000012,
+      "slack80": -309709.88000000094
+     },
+     {
+      "t": 0.920148874978853,
+      "lambda50": 0.1272023635541124,
+      "lambda80": 0.008724484181078051,
+      "slack50": -338290.4000000014,
+      "slack80": -321361.36000000074
+     },
+     {
+      "t": 0.928438504483167,
+      "lambda50": 0.13007896542389852,
+      "lambda80": 0.007310369510836225,
+      "slack50": -316673.90000000136,
+      "slack80": -331987.8600000008
+     },
+     {
+      "t": 0.936728133987481,
+      "lambda50": 0.13245760304430393,
+      "lambda80": 0.011713839954792677,
+      "slack50": -298799.4000000014,
+      "slack80": -298897.56000000075
+     },
+     {
+      "t": 0.945017763491795,
+      "lambda50": 0.12361318841704699,
+      "lambda80": 0.01053598816205903,
+      "slack50": -365261.6000000014,
+      "slack80": -307748.6400000007
+     },
+     {
+      "t": 0.953307392996109,
+      "lambda50": 0.13175185649161397,
+      "lambda80": 0.009211408581680479,
+      "slack50": -304102.80000000156,
+      "slack80": -317702.3200000007
+     },
+     {
+      "t": 0.9615970225004229,
+      "lambda50": 0.132296476611073,
+      "lambda80": 0.008157731134318875,
+      "slack50": -300010.2000000016,
+      "slack80": -325620.28000000067
+     },
+     {
+      "t": 0.9698866520047369,
+      "lambda50": 0.1294259961617764,
+      "lambda80": 0.009893034076154904,
+      "slack50": -321580.7000000016,
+      "slack80": -312580.1800000006
+     },
+     {
+      "t": 0.9781762815090509,
+      "lambda50": 0.12979529081395627,
+      "lambda80": 0.008353888061672504,
+      "slack50": -318805.60000000166,
+      "slack80": -324146.24000000063
+     },
+     {
+      "t": 0.9864659110133649,
+      "lambda50": 0.13459129069308062,
+      "lambda80": 0.010897151970936493,
+      "slack50": -282765.60000000166,
+      "slack80": -305034.6400000007
+     },
+     {
+      "t": 0.9947555405176789,
+      "lambda50": 0.12767536305384514,
+      "lambda80": 0.00911776681711493,
+      "slack50": -334736.0000000018,
+      "slack80": -318406.0000000007
+     }
+    ]
+   }
+  },
+  "demand_wave": {
+   "applicants_A": 11821,
+   "applicants_B": 11822,
+   "limits_A": [
+    0.15,
+    0.01
+   ],
+   "limits_B": [
+    0.15,
+    0.01
+   ],
+   "lambda0": [
+    0.1084951029268191,
+    0.018376513782430798
+   ],
+   "eta0": 0.1,
+   "eta_scale": 0.10673776054289869,
+   "permutations": 20,
+   "order": "demand_wave",
+   "share_high_demand_B": 0.8974792759262392,
+   "hindsight": {
+    "approval_rate": 0.7316866858399594,
+    "volume": 264920574.0,
+    "expected_profit": 27730557.739289023,
+    "realized_profit": 28291774.68,
+    "share_pti_gt50": 0.14976521227075404,
+    "share_pti_gt80": 0.009853323056743793,
+    "default_rate_approved": 0.026358381502890174,
+    "default_rate_pti_gt50": 0.023052959501557634,
+    "avg_amount_in_incomes": 4.313988439306359,
+    "compliant": true,
+    "lp_bound": 27738259.38297457,
+    "gap_vs_lp_bound": 0.0002776541807909171,
+    "dual50": 0.10870877122609972,
+    "dual80": 0.018223893568658937
+   },
+   "pti_cap_50": {
+    "approval_rate": 0.5959228556927761,
+    "volume": 225244688.0,
+    "expected_profit": 23493133.04619313,
+    "realized_profit": 24029168.7,
+    "share_pti_gt50": 0.0,
+    "share_pti_gt80": 0.0,
+    "default_rate_approved": 0.02711142654364798,
+    "default_rate_pti_gt50": NaN,
+    "avg_amount_in_incomes": 4.313981547196593,
+    "compliant": true,
+    "pct_of_hindsight_lp": 0.8469577244134125
+   },
+   "policies": {
+    "fcfs": {
+     "runs": 20,
+     "expected_profit_mean": 26079479.860797413,
+     "expected_profit_std": 21995.998496517903,
+     "pct_of_hindsight_lp_mean": 0.9401988603799957,
+     "pct_of_hindsight_lp_min": 0.9384645329400314,
+     "realized_profit_mean": 26838367.173,
+     "compliance_rate": 1.0,
+     "share_pti_gt50_max": 0.14968982479773402,
+     "share_pti_gt80_max": 0.009972936876523376,
+     "approval_rate_mean": 0.7357130773134832,
+     "default_rate_pti_gt50_mean": 0.04053072730373629,
+     "blocked_share_mean": 0.8797749957705973,
+     "final_lambda50_mean": 0.0,
+     "final_lambda80_mean": 0.0
+    },
+    "static_price": {
+     "runs": 20,
+     "expected_profit_mean": 27650686.91587458,
+     "expected_profit_std": 31509.62932934334,
+     "pct_of_hindsight_lp_mean": 0.9968428996970973,
+     "pct_of_hindsight_lp_min": 0.9942919996204812,
+     "realized_profit_mean": 28205218.713,
+     "compliance_rate": 1.0,
+     "share_pti_gt50_max": 0.14952013000607844,
+     "share_pti_gt80_max": 0.009231573401019743,
+     "approval_rate_mean": 0.7389274234478092,
+     "default_rate_pti_gt50_mean": 0.02593734968125011,
+     "blocked_share_mean": 0.008099306377939436,
+     "final_lambda50_mean": 0.1084951029268191,
+     "final_lambda80_mean": 0.01837651378243079
+    },
+    "adaptive_price": {
+     "runs": 20,
+     "expected_profit_mean": 27625962.201515533,
+     "expected_profit_std": 14559.918252510339,
+     "pct_of_hindsight_lp_mean": 0.9959515418790852,
+     "pct_of_hindsight_lp_min": 0.9951039188394593,
+     "realized_profit_mean": 28194542.726999998,
+     "compliance_rate": 1.0,
+     "share_pti_gt50_max": 0.14917940914554567,
+     "share_pti_gt80_max": 0.00956094628446372,
+     "approval_rate_mean": 0.7241202842158687,
+     "default_rate_pti_gt50_mean": 0.024771008156730973,
+     "blocked_share_mean": 0.0008966333953645744,
+     "final_lambda50_mean": 0.0951559774178387,
+     "final_lambda80_mean": 0.022586309268893868
+    },
+    "adaptive_price_cold_start": {
+     "runs": 20,
+     "expected_profit_mean": 27626463.66305592,
+     "expected_profit_std": 11472.274708035493,
+     "pct_of_hindsight_lp_mean": 0.9959696202139033,
+     "pct_of_hindsight_lp_min": 0.995237553742017,
+     "realized_profit_mean": 28200576.560999997,
+     "compliance_rate": 1.0,
+     "share_pti_gt50_max": 0.14921323952178944,
+     "share_pti_gt80_max": 0.009669825345322803,
+     "approval_rate_mean": 0.7242302486888852,
+     "default_rate_pti_gt50_mean": 0.024726405773002814,
+     "blocked_share_mean": 0.0022458128912197597,
+     "final_lambda50_mean": 0.09568366118139712,
+     "final_lambda80_mean": 0.02199379333419451
+    },
+    "static_price_no_guard": {
+     "runs": 20,
+     "expected_profit_mean": 27928001.30683918,
+     "expected_profit_std": 3.822067201454766e-09,
+     "pct_of_hindsight_lp_mean": 1.0068404408959082,
+     "pct_of_hindsight_lp_min": 1.0068404408959084,
+     "realized_profit_mean": 28489143.48,
+     "compliance_rate": 0.0,
+     "share_pti_gt50_max": 0.15660106489517936,
+     "share_pti_gt80_max": 0.009617153829124462,
+     "approval_rate_mean": 0.742598545085434,
+     "default_rate_pti_gt50_mean": 0.025951557093425604,
+     "blocked_share_mean": 0.0,
+     "final_lambda50_mean": 0.1084951029268191,
+     "final_lambda80_mean": 0.01837651378243079
+    },
+    "adaptive_price_no_guard": {
+     "runs": 20,
+     "expected_profit_mean": 27665559.61759808,
+     "expected_profit_std": 9191.08712891689,
+     "pct_of_hindsight_lp_mean": 0.9973790797622613,
+     "pct_of_hindsight_lp_min": 0.9967410300699914,
+     "realized_profit_mean": 28236541.644,
+     "compliance_rate": 0.25,
+     "share_pti_gt50_max": 0.1499522333023718,
+     "share_pti_gt80_max": 0.010591768370647861,
+     "approval_rate_mean": 0.7243994248012182,
+     "default_rate_pti_gt50_mean": 0.024750136003032025,
+     "blocked_share_mean": 0.0,
+     "final_lambda50_mean": 0.0951559774178387,
+     "final_lambda80_mean": 0.022586309268893868
+    }
+   }
+  }
+ },
+ "validation": {
+  "master_scale": [
+   {
+    "grade": 1,
+    "pd_from": 0.0,
+    "pd_to": 0.01,
+    "n": 9571,
+    "share": 0.31903333333333334,
+    "defaults": 62,
+    "dr": 0.0064779019956117435,
+    "pd_mean": 0.005827528915742652,
+    "p_binomial": 0.21827484492761898,
+    "p_jeffreys": 0.19963878253277578
+   },
+   {
+    "grade": 2,
+    "pd_from": 0.01,
+    "pd_to": 0.02,
+    "n": 3966,
+    "share": 0.1322,
+    "defaults": 55,
+    "dr": 0.013867876954109935,
+    "pd_mean": 0.010710264705858051,
+    "p_binomial": 0.03583831485329531,
+    "p_jeffreys": 0.030602734329556073
+   },
+   {
+    "grade": 3,
+    "pd_from": 0.02,
+    "pd_to": 0.04,
+    "n": 4799,
+    "share": 0.15996666666666667,
+    "defaults": 107,
+    "dr": 0.022296311731610754,
+    "pd_mean": 0.023101071462200362,
+    "p_binomial": 0.6578062140129786,
+    "p_jeffreys": 0.639774562028083
+   },
+   {
+    "grade": 4,
+    "pd_from": 0.04,
+    "pd_to": 0.08,
+    "n": 5558,
+    "share": 0.18526666666666666,
+    "defaults": 281,
+    "dr": 0.050557754587981285,
+    "pd_mean": 0.05381205893032723,
+    "p_binomial": 0.8658656412103936,
+    "p_jeffreys": 0.8592023870772085
+   },
+   {
+    "grade": 5,
+    "pd_from": 0.08,
+    "pd_to": 0.16,
+    "n": 2835,
+    "share": 0.0945,
+    "defaults": 331,
+    "dr": 0.11675485008818343,
+    "pd_mean": 0.1160087174279215,
+    "p_binomial": 0.4593116868283983,
+    "p_jeffreys": 0.4477130249073248
+   },
+   {
+    "grade": 6,
+    "pd_from": 0.16,
+    "pd_to": 0.32,
+    "n": 1426,
+    "share": 0.04753333333333333,
+    "defaults": 327,
+    "dr": 0.22931276297335204,
+    "pd_mean": 0.23993041479889626,
+    "p_binomial": 0.8338819317788049,
+    "p_jeffreys": 0.825951571591704
+   },
+   {
+    "grade": 7,
+    "pd_from": 0.32,
+    "pd_to": 1.0,
+    "n": 1845,
+    "share": 0.0615,
+    "defaults": 842,
+    "dr": 0.45636856368563683,
+    "pd_mean": 0.46173251840616514,
+    "p_binomial": 0.6861737562149519,
+    "p_jeffreys": 0.677841470885964
+   }
+  ],
+  "hhi": 0.1941440977777778,
+  "psi_train_test": 0.0005817206096935081,
+  "dr_monotone_across_grades": true,
+  "treeshap_local_accuracy_max_abs_err": 8.659739592076221e-15,
+  "shap_importance_rank_stability_min_spearman": 0.9999999999999999,
+  "shap_global_importance": {
+   "util": 0.6702386705050196,
+   "age": 0.27629775697829334,
+   "dpd30": 0.30309053891429255,
+   "dpd60": 0.12285545295978713,
+   "dpd90": 0.1953440716485337,
+   "debt_ratio": 0.157045590851118,
+   "income": 0.10232788337063248,
+   "open_lines": 0.170171451161665,
+   "re_lines": 0.10755071178507876,
+   "dependents": 0.02140017167961282
+  }
+ },
+ "manifest": {
+  "python": "3.13.18",
+  "packages": {
+   "numpy": "2.5.3",
+   "pandas": "3.0.5",
+   "scikit-learn": "1.9.1",
+   "lightgbm": "4.7.0",
+   "scipy": "1.18.1",
+   "optbinning": "1.1.0",
+   "ortools": "9.15.6755"
+  },
+  "data_sha256": "bd4eeb5341b179a4caaa48a6e673f8198014455608f5afe21a3f6f1a900498f9",
+  "seeds": {
+   "split": 42,
+   "lgb": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "bootstrap": 0,
+   "sampling": 7
+  },
+  "sizes": {
+   "train": 90000,
+   "valid": 30000,
+   "test": 30000
+  },
+  "model_sha256": {
+   "mono": "9ea3db67417642152c568b7503fd9cfc9218b55a3628971d51a3281318e82223",
+   "free": "86ef77cde672186188651e26a25e24d6cacf99cfc337e13a5c12f4e530530da1"
+  }
+ }
+}

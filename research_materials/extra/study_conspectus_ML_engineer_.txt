@@ -1,0 +1,63 @@
+Т-Образование
+[link: /school/]
+[link: /school/mshp/]
+[link: /it-courses/]
+[link: /school/generation/]
+[link: /activities/sirius/]
+[link: /school/bilet-v-leto/]
+[link: /school/project-activities/]
+[link: /study/conspectus/]
+[link: /activities/]
+[link: /academy/]
+[link: /it-courses/]
+[link: /academy/base/]
+[link: /academy/start-in-career/]
+[link: /academy/]
+[link: /activities/sirius/]
+[link: /scholarship/]
+[link: /study/conspectus/]
+[link: /activities/events/]
+[link: /start/]
+[link: /experience-in-it/]
+[link: https://tbank-online.com/career/]
+[link: /work/professors/]
+[link: /start/mshp/]
+[link: /teachers/]
+[link: /activities/grant-elementary/]
+[link: /school/partnership-schools/]
+[link: /school/project-activities/]
+[link: /start/mshp/]
+[link: /study/conspectus/]
+[link: /activities/events/]
+[link: /legal/]
+[link: /]
+Личный кабинет
+[link: https://edu.tbank.ru/sign-in/]
+[link: /study/conspectus/]
+[link: /study/conspectus/ML_engineer/]
+Выбор профессии: ML-инженер
+Привет! Я Саша, занимаюсь компьютерным зрением в антиспуфинге: помогаю охранным системам банка узнавать клиентов в лицо в случаях, если есть подозрение, что это мошенник. Расскажу о ML-инженерах, рутинных задачах и процессе отбора в команду.
+О профессии
+ML-инженер занимается исследованиями и построением моделей. Сначала я читаю статьи и смотрю код по аналогичным задачам. Затем создаю демомодель: нужно понять, реализуема ли задача. Дальше развиваем идею и достигаем требуемых метрик. Проверяем модель на реальных кейсах, смотрим, не нужно ли дорабатывать. Готовую модель интегрируем с сайтом или приложением.
+Я работаю в команде компьютерного зрения. 10% времени уходит на чтение статей, чтобы успевать следить за развитием области, 50% — на сборку набора данных для обучения модели и размещение данных, 40% — на проверку гипотез, выявление проблем и их решение.
+Сейчас я занимаюсь антиспуфингом: помогаю системам банка идентифицировать владельца карты, чтобы защитить его от мошенников. Мы видим сигнал о подозрительной операции и дополнительно ее проверяем. Например, запрашиваем селфи. Тут две подзадачи: распознать лицо и убедиться, что на снимке живой человек, а не маска или фото.
+Как подготовиться к специальности
+На отборе в команду спрашиваем о структурах данных и алгоритмах, просим запрогать задачи. На секции по базовому ML задаем вопросы про линейную и логистическую регрессию, SVM и ближайших соседей, Random Forest, бустинг, РСА. Дальше набор вопросов зависит от команды, в которую собирается кандидат.
+Наши рабочие инструменты — это Wiki, Jira для постановки задач, GitLab для хранения кода, Jupiter для визуализации. Для проведения экспериментов использую внутренний сервер, основной код пишу в Pytorch и использую Transformers — библиотеку от Hugging Face.
+В универе рекомендую учить линейную алгебру, матанализ, теорию вероятностей, статистику. Дискретный анализ не суперрелевантен, но полезен. Computer Science — алгоритмы и структуры данных, базы данных. Языки: топ-1 — Python, знание С++/Go/R будет плюсом.
+Из полезных ресурсов рекомендую:
+• Deeplearningbook — сайт-книга, которую советуют многие для начинающих;
+• Open Data Science — сообщества дата-сайентистов;
+• MLcourse.ai и DLcourse.ai — открытые курсы по машинному обучению;
+• Учебник по машинному обучению от Яндекс Образования;
+• Сборник статей и датасетов по ML с исходными кодами;
+• Учебник по NLP.
+А для погружения в профессию подойдет наша стажировка.
+[link: https://cdn.tbank-online.com/static/documents/personal-data-processing-policy-of-t-education.pdf]
+[link: https://cdn.tbank-online.com/static/documents/e4f5df1b-5401-4091-b6ca-8af82e27ed4b.pdf]
+По всем вопросам обращайтесь на best-talents@tbank.ru
+2026, АНО ДПО «Т‑Образование»
+[link: https://vk.com/teducation/]
+[link: https://t.me/tbank_education/]
+[link: https://cdn.tbank-online.com/static/documents/4b32516b-5760-4af2-a331-7385c9394edd.pdf]
+[link: /study/documents/]

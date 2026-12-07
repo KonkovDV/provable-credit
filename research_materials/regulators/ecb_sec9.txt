@@ -1,0 +1,458 @@
+9 The use of machine learning techniques in internal
+models
+9.1 General principles on internal models making use of machine
+learning techniques
+30. The principles defined in this section relate to selected topics that typically arise in
+connection with the use of highly sophisticated modelling approaches in the Pillar 1
+31 As defined in Article 76(3), sub-paragraph 4, of the CRD.
+32 The appropriate level of management (the management body or senior management) depends on the
+corporate governance model and the severity of the results.
+33 The appropriate level of management (the management body or senior management) depends on the
+corporate governance model and the severity of the results.
+34 This principle is defined in the context of the ECB Guide on climate-related and environmental risks.
+ models, which can loosely be referred to as machine learning (ML) techniques.
+While some of the topics are unique to ML techniques, others are already known
+from traditional approaches, but gain in importance in the context of ML techniques.
+31. While there is no uniform definition of ML owing to the wide variety of approaches
+used and the blurred boundary with traditional techniques, the ECB takes a
+practitioner’s view of ML and refers to complex statistical approximation techniques.
+More specifically:
+• For the purpose of this guide, ML techniques refer to models which rely on a
+large number of parameters, can represent highly non-linear functions and/or
+may require large amounts of data for their calibration (training). Also, some ML
+techniques are well adapted to process unstructured data, such as text.
+• In parallel, ML techniques are characterised as being highly complex and
+presenting limited explainability/interpretability.35
+32. The ECB considers the use of ML in internal models to be an overarching topic
+generally applicable to all internal models used for Pillar 1 purposes, irrespective of
+the underlying risk type. This paradigm guided the general design of the principles
+set out in this document, even if these principles were drafted primarily from the
+standpoint of credit risk and have since been supplemented for market and
+counterparty credit risk where possible. Therefore, as a default, each principle cites
+the legal basis for credit risk, while market and counterparty risk references were
+added more selectively. Note that certain supervisory expectations in this section are
+deemed relevant only in the context of credit risk models, so it is not reasonably
+expected that they should apply to internal models for other risk types.
+33. The principles set forth in this section should be implemented in a proportionate
+manner, depending on, inter alia, the complexity36 of the internal models making use
+of ML techniques (hereinafter, “ML-based internal models”) and on the specific area
+where the ML techniques are used within the internal models (ML techniques used
+for data preparation, modelling, challenger tools etc.).
+34. The use of ML techniques in internal models should be viewed as a driver in their
+complexity assessment (as set out in paragraph 13 of this chapter). Consequently, it
+should also be viewed as a driver in their materiality assessment (as described in
+paragraph 23 of the chapter on credit risk). Accordingly, all else being equal, ML-
+based internal models are more likely to be classified as material than models that
+do not rely on ML techniques, with subsequently higher expectations towards
+management reporting and internal validation, as explained in paragraph 25 of the
+chapter on credit risk.
+35 For example, generalised linear models (such as linear or logistic regressions) are not deemed to be
+ML techniques for the purposes of this guide.
+36 The complexity of an internal model can be characterised mainly in terms of the mathematical
+methodology, the data basis (i.e. the amount and types of risk drives used within the model), and the
+use of the ML technique within the model (e.g. ML technique as a supporting vs. central component of
+the internal model, and the degree of automation). More complex internal models tend to pose higher
+challenges in terms of the explainability of the output (see Section 9.7.2 on the mathematical
+methodology).
+9.2 Governance of machine learning-based internal models
+35. Institutions should reflect the risks stemming from the use of ML-based internal
+models in their governance frameworks and processes. This should include
+addressing ML-related challenges in model risk governance, including data
+governance, internal validation governance, management of extensions and
+changes to internal models, and ensuring that all the stakeholders involved possess
+the necessary skills, capabilities and expertise. Consequently, all three lines of
+defence, including compliance and the risk control unit as the second line and
+internal audit as the third line, should be aware of ML-related challenges.
+9.2.1 Skills, capabilities and expertise
+36. The main stakeholders in contact with ML-based internal models within the institution
+should have sufficient skills, capabilities and expertise regarding ML techniques to
+discharge their duties in managing model risk. These stakeholders comprise staff
+attached to the development function, validation function, internal audit, model users,
+senior management and the management body, as well as the risk committee.37
+37. Where institutions determine own funds requirements at consolidated and/or
+individual levels, sufficient internal knowledge of ML techniques should be present at
+all relevant legal entities.
+9.2.2 Management of model changes
+38. Institutions should ensure that their changes policy defines what constitutes a
+change with regard to ML-based internal models, as referred to in paragraph 96 of
+the chapter on credit risk and in Annex 3, Part II, Section 2, paragraph 13(f) of
+Commission Delegated Regulation (EU) 2015/942. As such, institutions should
+clarify the potential implications of using ML techniques in internal models for the
+assessment of the qualitative criteria considered in the classification of the
+materiality of model changes. In particular, as part of the definitions, methods,
+metrics and significance levels for the impact assessment, threshold calculations and
+classification of changes, as referred to in paragraph 98(b) of the chapter on credit
+risk, the change policy should provide clear criteria on how to distinguish cases
+where changes to the ML techniques should be understood as changes to the
+internal models. In the case of market risk, the criteria should distinguish between
+37 The ECB’s understanding of this expectation concerning:
+Internal validators results from Articles 185, 294, 325bj(1) and 369(1) of the CRR, as also clarified in
+paragraph 24 of this chapter.
+• Internal auditors results from Articles 191, 293(1)(h), 325bi(1)(d) and 368(1)(d) of the CRR, as also
+clarified in paragraph 27 of this chapter.
+• Model users results from Articles 174(e), 287(e), 325bi(1)(d) and 368(1)(d) of the CRR, as also
+clarified in point (ii) of paragraph 74(a), point (ii) of the chapter on credit risk.
+• Senior management and the management body results from Articles 189(1)-(2) and 293(1)(d) of the
+CRR, as also clarified in paragraph 37 of the chapter on credit risk.
+• The risk committee results from Article 76(3) of the CRD.
+ changes to the ML techniques that should be understood as model changes and
+those that should be understood as model maintenance.38
+39. The ECB generally expects that the initial switch in the design of an internal model
+from a largely traditional approach to a mostly ML-based approach should be
+classified as a material change in line with Annex 1, Part 2, Section 1, paragraphs
+2(a) and (f) of Commission Delegated Regulation (EU) No 529/2014.
+40. When ML-based internal models are used, and particularly in the case of dynamic
+models, institutions should duly consider the following two requirements in their
+assessment leading to the classification of model changes by monitoring the
+updates, as well as autonomous adaptations, recalibrations and changes:
+(a) Part II, Section 1, paragraph (2)(d) of Annex I of Commission Delegated
+Regulation (EU) No 529/2014, since a significant change in the rank ordering or
+in the distribution of exposures should be considered a material change;
+(b) Article 3(3) of Commission Delegated Regulation (EU) No 529/2014 as
+amended by Commission Delegated Regulation (EU) 2015/942, as no material
+change should be split into several changes or extensions of lower materiality.
+41. Where institutions use dynamic ML-based internal models or components, they
+should justify the reason for this approach and effectively monitor the evolution of the
+component or of the internal model at an appropriate frequency. In particular,
+institutions should monitor the performance of the component or of the internal
+model, analyse how the updates affect the outputs of the internal model, and assess
+whether the updates could lead to unexpected or undesired changes in the logic of
+the internal model and how it could affect its use in the institution’s activities or
+decision-making. Institutions should also ensure that their change policy covers this
+type of model and its implications accordingly, and they should establish a suitable
+and documented monitoring process in order to identify changes, prevent the
+automatic implementation of material changes and of non-material changes requiring
+ex ante notification, and recognise model drift (i.e. changes in the model’s
+performance).39 The monitoring should also indicate if and when a series of
+automatic non-material changes leads to a material change in the model.
+9.3 Internal validation of machine learning-based internal models
+42. The decision regarding the appropriate organisational arrangements ensuring the
+effective independence of the internal validation function should duly consider the
+complexity of the institutions’ internal models. Hence, the ECB considers that the
+38 According to recital (7) of Commission Delegated Regulation (EU) 2015/942, model maintenance is to
+be understood as “ongoing alignment of the models to the calculation dataset used, correction of errors
+or minor adjustments necessary for the day-to-day maintenance of the internal approaches, which
+occur in the strict limit of the already approved methods, processes, controls, data collection and IT
+systems”. For IMM models, examples illustrating the difference between model change and model
+maintenance can be found in the ECB Guide on Materiality Assessment (EGMA) (Section 3.10).
+39 Supervisory expectations regarding the monitoring of model drift are presented in paragraph 63 of this
+chapter.
+ extensive usage of ML techniques by an institution as part of its internal models may
+lead to the need for a more robust40 organisational arrangement in line with
+paragraph 19 of this chapter.
+43. Institutions’ internal validation policies and procedures should explicitly account for
+the use of ML techniques in internal models and/or in the validation process itself. In
+particular:
+(a) Internal validation should effectively challenge the modelling decisions taken
+regarding ML-based internal models, assessing whether their complexity is
+justified, and evaluating the stability and robustness of the outcomes with
+respect to other possible approaches taken, hyperparameters selected41 and
+the randomness of the training process. Internal validation should also assess
+the implications of the ML techniques used within the internal models being able
+to fit the training dataset beyond its generalisation capacities (including
+overfitting) and should pay particular attention to the performance of ML
+techniques and ML-based internal models measured using out-of-sample42 and
+out-of-time data.
+(b) The frequency of the validation activities should be commensurate with the ML-
+based internal model’s complexity and model risk, meaning that the appropriate
+frequency for performing the activities referred to in paragraphs 52(g) and 52(h)
+of the chapter on credit risk might actually be higher than the one suggested in
+these respective paragraphs for ML-based internal models, so as to ensure that
+any material deficiency is detected within a reasonable time period.
+(c) The ECB expects institutions to rely on a set of explainability techniques and
+tools when carrying out internal checks to reliably identify circumstances
+(including instances) where an ML-based internal model is not working
+effectively pursuant to Article 175(4)(c) of the CRR, the causes for a
+deterioration in the model’s performance and stability in accordance with Article
+174(d) of the CRR, as well as the reasons for the deviation in the risk estimates
+from their realised values pursuant to Article 185(e) of the CRR.
+(d) Besides the analyses of the ML-based internal models themselves, the internal
+validation activities should also analyse the explainability techniques and tools43
+used in conjunction with the ML-based internal models. These analyses should
+be performed at least yearly, addressing in particular the adequacy and
+appropriateness of the chosen explainability techniques and tools.
+40 Paragraph 19 of this chapter presents, under letters (a) to (c), the different possible organisational
+arrangements in order of decreasing robustness.
+41 A hyperparameter is a configuration parameter which specifies details of the learning process (e.g.
+number of branches in a decision tree, number of clusters in a clustering algorithm, the C and sigma
+hyperparameters for support vector machines, the k in k-nearest neighbours, the learning rate for
+training a neural network, or the choice of optimiser) before the model training begins.
+Hyperparameters are external to the model and their value cannot be estimated from data or changed
+during the training process, so they are often specified by the practitioner, set using heuristics or tuned
+for a given modelling problem (i.e. adjusted in a separate hyperparameter optimisation loop).
+42 This sample of data should be independent of the data used to train the parameters of the model and
+to determine the values of the hyperparameters.
+43 This concept is presented in more detail in Section 9.7 of this chapter.
+9.4 Internal audit of machine learning-based internal models
+44. To ensure that ML-based internal models can be reliably audited, it is important to
+look at the special characteristics of ML techniques when considering the adequacy
+of internal audit resources, tools and processes, as explained in paragraph 27 of this
+chapter.
+45. When performing the general risk assessment and drawing up the work plan as
+described in paragraph 62 of the chapter on credit risk, the ECB expects the
+institution to consider whether the use of ML-based internal models might lead to
+higher model risk for the corresponding specific area, as described in paragraph
+63(a) of the chapter on credit risk. This is due to the general expectation that ML
+techniques may carry specific risks when compared with traditional approaches, and
+that general model risks may increase when using ML techniques.
+46. Depending on the outcome of the general risk assessment, internal audit should set
+an appropriate intensity and frequency for the audit engagements for ML-based
+internal models. In the case of highly complex and/or dynamic ML-based internal
+models, the ECB expects that typically an institution should consider an increased
+risk as described in paragraph 63(a) of the chapter on credit risk, and thus, a deep
+dive should be included in the annual audit work plan. Furthermore, if special
+information needs, newly identified shortcomings, or unexpected events and
+developments occur for highly complex and/or dynamic ML-based internal models,
+the ECB recommends that additional audits outside of the annual audit work plan be
+performed.
+47. The ECB expects internal audit to assess whether any aspects exist that are
+particularly relevant for ML-based internal models and that are not already
+mentioned in paragraph 64 of the chapter on credit risk. If they do, internal audit
+should also include its opinion on these aspects in the general risk assessment.
+48. In order to properly audit ML-based internal models, internal audit should duly
+consider the relevance and meaningfulness of the audit techniques applied.
+49. The ECB is of the view that, pursuant to Articles 288, 293(1)(h), 325bi(1)(h),
+368(1)(h) and 376(3) of the CRR, the principles mentioned above regarding internal
+audit should also be considered relevant for market, counterparty credit risk, and
+credit valuation adjustment.
+9.5 Data governance and maintenance for ML-based internal models
+50. It is best practice for institutions to define standards aligned with common practices
+and/or academic research44 for assessing the adequacy of the data types, amounts
+and sources used as inputs for ML-based internal models in relation to the specific
+ML technique they are being used for. This applies, for example, to synthetic (i.e.
+44 Academic research is understood here as papers published in high quality peer reviewed journals.
+ artificially generated) or unstructured data (e.g. text documents, social media
+interactions, or video recordings).
+51. In addition to the general expectations for the data quality framework related to
+internal model-based approaches, input data for ML techniques used within internal
+models should undergo an additional exploratory analysis to ensure a clear
+understanding of data formats, the treatment of missing values, and potential
+sources of bias.
+9.6 IT and third-party involvement in the context of ML-based internal
+models
+52. An institution should ensure that its IT infrastructure is capable of supporting its
+needs, especially if it uses ML-based internal models with potentially more complex
+data needs (e.g. unstructured data) and higher demand for computational power.
+53. In addition to the requirements set out in paragraph 120 of the chapter on credit risk
+and the ECB's expectations in that regard, the ECB considers it best practice for an
+institution to ensure that its IT infrastructure provides a traceable solution (including
+model versioning) to help track all steps, criteria and choices throughout the entire
+process related to the functioning of ML-based internal models. As such, the IT
+infrastructure should allow an institution to replicate and verify the decisions made by
+ML-based internal models, thus helping to ensure the auditability and traceability of
+the system.45
+54. The ECB is of the view that, pursuant to Articles 325bi and 368(1) and (2) of the
+CRR, the principles on IT infrastructure above should also be considered relevant for
+market risk and counterparty credit risk models.
+55. In addition to the requirements set out in Section 11 of this chapter and the ECB’s
+expectations in that regard, in order to be able to identify, assess and appropriately
+manage the risks stemming from delegating internal functions and tasks related to
+ML-based internal models, institutions should ensure that ML-based internal models
+are explicitly and adequately integrated into their outsourcing policies and processes
+for recognising and assessing outsourcing arrangements.
+56. In light of the EBA Guidelines on outsourcing arrangements, the ECB is of the view
+that the principle described above should also be considered relevant for internal
+models for market risk, counterparty credit risk and credit valuation adjustment.
+45 Best practice identified from the description included in Section 4 of the EBA report on big data and
+advanced analytics.
+9.7 Mathematical methodology of ML-based internal models
+9.7.1 Model development46
+57. The methodology used to define the structure of an ML component and to estimate
+its parameters should be adequately justified and, where appropriate, based on
+statistical/optimality criteria. In addition, institutions should consider the potential bias
+on the estimates stemming from over- and under-fitting and choose an appropriate
+level of model complexity. To this end, institutions should identify all relevant
+hyperparameters of their ML components. Unless otherwise justified, the
+determination of their values should be based on the model’s ability to generalise. In
+this respect, the data sample used to measure the generalisation capacity of an ML
+component should be independent of the data sample used to train its parameters.
+58. Due to the ability of ML algorithms to fit the training data sample beyond their
+generalisation capabilities, the distribution of the prediction of an ML technique on
+the training data sample will usually differ from the distribution based on the overall
+population.47 Consequently, when developing an internal model where an ML-
+component is applied to observations included in its training data sample48,
+institutions should assess the potential bias arising from this approach and address
+the implications accordingly.
+59. The documentation of ML components should allow for their replication, including a
+determination of the parameters and hyperparameters. Where the training algorithm
+relies on simulation, the seeds used to generate the random numbers should be
+stored. The exact ordering of the observations in the training sample should also be
+stored in some cases49 in order to ensure replicability.
+46 The legal background for expectations regarding the model development for credit risk internal models
+is given by Article 144(1)(a), Article 174(a), Article 175(1), (2), (4)(a)-(c), Article 179(1)(a) and Article
+180(1)(d) of the CRR, Article 35(1)(a)-(c) and Article 40(a)-(c) of Commission Delegated Regulation
+(EU) No 2022/439 and Paragraphs 96 and 105 of the EBA Guidelines on PD and LGD.
+47 The term “generalisation” refers to the ability of a modelling technique to classify or forecast new data
+that have not been used to train the model. Even in the absence of overfitting, modelling techniques
+are well known to lead to lower estimation error on the training data than on the general population.
+This phenomenon is even more prominent in ML approaches due to the larger number of degrees of
+freedom (when compared with traditional approaches).
+For example, in the development of IRB models, it is common practice to use the same data
+sequentially in the following manner: (i) first, for training the parameters of a ranking method, and (ii)
+second, when assessing the homogeneity/heterogeneity of the resulting rating grades and when
+quantifying the probability of default (PD). If the ranking method is based on an ML technique, the
+scores resulting from the ranking method could be distributed differently in the sample used to train its
+parameters than in the overall population. Consequently, this sequential use of a data sample might
+affect the assessment of the homogeneity/heterogeneity of rating grades and lead to a bias in the
+quantified PDs, as the PDs could be artificially low for those obligors with a perceived low risk of default
+and artificially high for those posing a higher risk of default.
+49 The ordering is of relevance as some methods (for example stochastic gradient descent) apply an
+iterative procedure which considers only a subset of the data each time. Therefore, the outcome is
+highly dependent on the order of the observations. Random forest or boosting models are other
+examples where the outcome relies on the order of the observations.
+9.7.2 Complexity and explainability
+60. The ECB expects institutions to motivate the complexity of their internal models and
+avoid unnecessarily complex modelling approaches by taking into account any trade-
+off between, on the one hand, the complexity of the modelling techniques and, on
+the other, the performance increase of the ML-based internal models as well as the
+enhanced achievement of the institution’s organisational objectives, efficiency in
+decision-making and risk steering.50
+61. Pursuant to Article 171(1)(b) of the CRR, the documentation of the rating process
+must allow third parties to understand the assignments of exposures to grades or
+pools, to replicate grade and pool assignments and to evaluate the appropriateness
+of the assignments. Meanwhile, Article 175(2) of the CRR requires institutions to
+document the rationale for their choice of rating criteria. In accordance with Article
+179(1)(a) of the CRR, the risk parameter estimates must be based on material risk
+drivers. Furthermore, Article 174(a) of the CRR states that the input variables must
+form a reasonable and effective basis for the resulting prediction. Therefore, in the
+ECB’s view, the inclusion of a large number of risk drivers increases the
+requirements of proper justification. Moreover, the ECB expects institutions to ensure
+the economic rationale of ML-based internal models and their risk drivers, as also
+highlighted in paragraph 58 of the EBA Guidelines on PD estimation, LGD estimation
+and treatment of defaulted assets, whereby institutions are expected to consult
+relevant experts from business areas with respect to the business rationale and risk
+contribution of the considered selection of risk drivers and rating criteria.
+62. According to Article 179(1)(a) of the CRR, the risk parameter estimates must be
+plausible and intuitive. The ECB is of the view that institutions using ML-based
+internal models may encounter situations where the functional relationship between
+model inputs and model outputs is not straightforward, thus hampering the
+plausibility and intuitiveness of the risk estimates. In this case, the ECB expects
+institutions to rely on a set of explainability techniques and tools to support the
+plausibility and intuitiveness of their estimates. The explainability techniques and
+tools should enable:
+(a) an assessment and quantification of the contribution made by the individual risk
+drivers to the model prediction on a global level (i.e. across all predictions), and
+the relationship between the output of the model and each risk driver;
+(b) the contribution of the individual key risk drivers to each given prediction.
+63. Institutions relying on explainability techniques and tools to ensure the plausibility
+and intuitiveness of their estimates should assess the approach considered while
+being aware of the relevant state-of-the-art techniques and tools. Moreover,
+institutions should define and document their use of the explainability techniques and
+50 The legal background for expectations regarding complexity is given by:
+For credit risk internal models: Article 144(1)(a) and (e) and Article 180(1)(d) of the CRR, Article 38(a)-
+(c), Article 46(4)(a) and (b), Article 48(i)(i) and (ii) and Article 54(f)(i)-(iii) of Commission Delegated
+Regulation (EU) No 2022/439, and paragraphs 96 and 105 of the EBA Guidelines on PD and LGD.
+For market risk internal models: Articles 325bh and 325bi of the CRR and Article 23 of the Final draft
+RTS on the assessment methodology for IMA and significant share.
+ tools, including the dimensions and criteria considered for their evaluation, their
+weaknesses and limits with regard to the resulting explanation, and the explainability
+requirements of the different stakeholders.
+64. The ECB considers that, as a minimum, the explanation resulting from the use of
+explainability techniques and tools should be robust, accurate and actionable51, so
+as to permit informed human judgement and well-founded human oversight of the
+pre-overrides model outputs.
+65. The ECB believes that different levels/depths of explainability should be provided to
+different stakeholders, depending on how they use the model.52 Accordingly,
+institutions should properly identify the relevant levels of explainability by relying on a
+dedicated set of explanatory techniques and tools that are appropriate and
+proportionate to each stakeholder. Stakeholders should also be made aware of the
+intrinsic level of complexity of the underlying model.53
+66. Pursuant to Articles 175(2) and 175(4)(c) of the CRR, institutions must document the
+explainability techniques and tools used, highlighting their weaknesses when put to
+use by the institution. This applies particularly to explainability techniques and tools
+that are models themselves (i.e. so-called “explainable artificial intelligence”, or “XAI”
+models).
+67. While the above principles on mathematical methodology are formulated mainly in
+the context of internal models for credit risk, the ECB is of the view that, in
+accordance with Articles 105(2)(a) and (7), 286(1), 290(2), 292 and 294 of the CRR,
+and Articles 325bh, 325bi, 325bj, 367(1)(a) and (b), 368, 369 and 370 of the CRR,
+they should also be considered relevant for market risk, counterparty credit risk, and
+credit valuation adjustment.
+9.8 Use of ML-based internal models
+9.8.1 Use for decision-making
+68. Pursuant to Article 144(1)(b) of the CRR and the explanation of that article provided
+in paragraphs 74 to 77 of the chapter on credit risk, the ECB is of the view that
+institutions should explicitly define, in their internal policies, the scope and purpose of
+the use of ML-based internal models in their risk management and decision-making
+processes and in their credit approval, internal capital allocation and corporate
+51 “Actionable” in the sense that based on the explanation, the stakeholder could take an action in the
+context required from him/her (e.g. perform an override).
+52 This understanding is derived from Articles 185(a), 189(2) and 190(2)(f), (g) and (h) of the CRR.
+53 The level of complexity is introduced in paragraph 13 of this chapter.
+ governance functions. This should include a precise delineation of the intended
+applications54, functionalities55 and limitations56 of these models.
+69. In line with the supervisory expectations documented in paragraph 60 of this chapter,
+the integration of ML-based internal models should align seamlessly with the broader
+business strategy.
+70. In accordance with paragraph 74 of the chapter on credit risk, where institutions use
+internal ratings or risk estimates resulting from ML-based internal models without
+leveraging on (part of) the ML-based internal models for the purposes of internal risk
+management, credit approval and other internal decision-making processes, their
+documentation showing the contribution made by these models to the overall
+decision-making processes should provide adequate reasons for not leveraging on
+(part of) the ML-based internal model in specific areas, thus ensuring that any
+discrepancies are explained in a sound and understandable manner.
+71. Moreover, institutions leveraging on ML-based internal models for risk management,
+credit approval and other internal decision-making processes should exercise
+sufficient vigilance regarding the added risks stemming from the use of these
+approaches (when compared with the use of more traditional approaches), for
+example due to the potential introduction of bias when modifying or adjusting these
+Pillar 1 models to make them fit for the other usages.57
+72. Pursuant to Articles 144(1)(b) and 177(2) of the CRR, when an institution uses ML-
+based internal models to assess, calculate and allocate its internal capital within the
+framework of the internal capital adequacy assessment process, it should ensure
+that model outcomes in stress tests and scenario analyses are explainable, plausible
+and not overly optimistic.
+73. The ECB understands that pursuant to Article 368(1)(a), (c), (d) and (g) of the CRR,
+the principles set out above on the use of ML for decision-making should also be
+considered relevant for market risk and counterparty credit risk models.
+54 Intended applications: internal policies should provide a precise delineation of the intended applications
+of ML-based internal models. This means specifying the areas or processes where the models will be
+applied, e.g. credit risk assessment.
+55 Functionalities: banks need to identify and outline the functionalities of ML-based internal models within
+their internal policies. This includes describing the specific tasks or functions that the models are
+designed to perform, such as predictive analytics, pattern recognition, optimisation, etc.
+56 Limitations: the internal policies should also clarify the limitations of ML-based models. This involves
+acknowledging the boundaries and constraints of the models, including potential biases, accuracy
+levels, data dependencies, and scenarios where human intervention may be required.
+57 For instance, the institution may consider a higher frequency for updating the ML-based internal model
+when using it for purposes other than the capital requirements calculation, or it may modify the ML-
+based internal model when using it for other purposes by including additional variables, which could be
+informative of discriminatory information or be based on non-traditional sources of data (including, but
+not limited to, social media activity and online behaviour). Such adjustments made to the ML-based
+internal models for the purpose of their other usages may lead to added risks for the institution in those
+respective usages.
+9.8.2 IRB: Human judgement in model use
+74. In connection with the ECB's expectations laid down in paragraph 80 of the chapter
+on credit risk and paragraphs 87 to 93 of that same chapter, the ECB expects an
+institution’s override policy to consider excessive numbers/extents of overrides
+and/or an accumulation of inappropriate justifications as a strong indicator
+questioning the design and assumptions of the ML-based internal model, especially
+with regard to its complexity.
+75. Pursuant to Article 39(a) of Commission Delegated Regulation (EU) 2022/439, the
+monitoring of overrides should include an assessment of the impact of the overrides
+on the performance of the rating model, if possible, by means of the computation of
+the marginal contribution of human judgement to the performance of the rating
+system. By extension of paragraph 92(a) of the chapter on credit risk, the ECB
+expects institutions to implement such monitoring for ML-based internal models and
+their ML-based modules. This monitoring should distinguish between input and
+output overrides as defined in Article 39(c) of Commission Delegated Regulation
+(EU) 2022/439.
+76. In accordance with Article 172(3) of the CRR, institutions must document and store
+sufficient information on all the overrides they conduct. The ECB believes that these
+documentation requirements are of particular importance for overrides of ML-based
+internal models and their ML-based modules, and should thus be fulfilled in a
+comprehensive manner. Specifically, for ML-based internal models that make use of
+an extensive number of input variables/risk drivers, the documentation should
+include details of the data and information not captured by the model, but considered
+for the override, and describe the relevance of this data and information to ensure a
+reliable assessment of the obligor’s creditworthiness.
+77. All personnel responsible for performing an override should have an in-depth
+understanding of the risk factors and criteria driving the pre-override calculation of
+the output in question. For that purpose, the ECB expects institutions to consider the
+relevant explainability techniques and tools before conducting an override. Based on
+Article 39 of Commission Delegated Regulation (EU) 2022/439, the ECB advises
+institutions to document the explainability techniques and tools considered for each
+rating override.
+78. In the context of ML-based internal models that make use of an extensive number of
+input data/risk drivers, and when adjusting these input data through human
